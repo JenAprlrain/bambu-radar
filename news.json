@@ -1,26 +1,26 @@
 {
-  "scan_iso": "2026-11-29T18:44:38.769873+00:00",
-  "last_updated": "November 29, 2026 at 06:44 PM UTC",
+  "scan_iso": "2026-11-30T23:27:22.431091+00:00",
+  "last_updated": "November 30, 2026 at 11:27 PM UTC",
   "live_daily_prints": [
     {
-      "name": "Sleigh-ly Hanging On | Winter Series",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/f88feea4-f13f-409c-81c7-54de5c842930/4941c440-32e3-402b-b457-a5f4eb112f1e.png",
-      "url": "https://thangs.com/m/1665594"
+      "name": "Santa Claus Christmas Table Lamp – 3D Printable 3MF",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/34016d19-bbe1-4a3d-b8d0-3bf3c9dc8b1d/photo%20(4).png",
+      "url": "https://thangs.com/m/1669534"
     },
     {
-      "name": "Infinite Notebook: Base set",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/a90bce01-5766-49ce-82e0-56ee17e1e0a4/01_5.jpg",
-      "url": "https://thangs.com/m/1666876"
+      "name": "Magical Hogwarts Owl in Decorative Box",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/3d41c79b-5cce-42a5-90d8-eaaa01d8fe19/4873_img_2.jpg",
+      "url": "https://thangs.com/m/1667789"
     },
     {
-      "name": "Mini Vehicle Pack - Stocking Stuffers Kit | No Supports, No ",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/a621e8b4-0551-44dd-b51f-7899336a24f1/Image%206.png",
-      "url": "https://thangs.com/m/1666933"
+      "name": "Clark Chunkwold and Cousin Chunkie - Christmas Vacation Kit ",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/5e824ec1-d77d-4fc9-997d-8dd83684da56/Image%205.png",
+      "url": "https://thangs.com/m/1671014"
     },
     {
-      "name": "Christmas Tree Spiral Puzzle",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/2ce9f64e-968f-4f18-8d0c-b489a5f5b697/christmas-tree-spiral-puzzle_05_Thangs_900x1100.jpg",
-      "url": "https://thangs.com/m/1661755"
+      "name": "PAWZONE: MODULAR WALL ORGANIZER",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/e5ff0e3a-ae17-4923-9a49-78073b9a181f/IMG_7365.JPG",
+      "url": "https://thangs.com/m/1493148"
     }
   ],
   "youtube_videos": [
@@ -48,7 +48,7 @@
   ],
   "priority_articles": [
     {
-      "id": "web-2792895124386765444",
+      "id": "web-2834152200480859998",
       "title": "Bambu Lab P3C 3D printer promises near H3C features at half price - Neowin",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -58,7 +58,7 @@
       "timestamp": "Nov 24, 2026"
     },
     {
-      "id": "web-4570169751443438747",
+      "id": "web-5824576554325349922",
       "title": "How much is the Bambu Lab P3C? $1,149 with five tools, and what it leaves out next to the H3C - Nacionale",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -68,7 +68,7 @@
       "timestamp": "Nov 24, 2026"
     },
     {
-      "id": "web-7560796225032831710",
+      "id": "web-7403268058908913282",
       "title": "Bambu Lab shows off H3C tool changer, first laser at Formnext 2026 — Prusa Research, Snapmaker, Creality, Elegoo, Anycubic, and Flashforge also on display - Tom's Hardware",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -78,7 +78,7 @@
       "timestamp": "Nov 24, 2026"
     },
     {
-      "id": "web-4147942769712275762",
+      "id": "web-3312482540237904820",
       "title": "Bambu Lab's H3C arrives in Malaysia at RM12,999; 9-tool 3D printer capable of material swapping in 6 seconds - Nasi Lemak Tech",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -88,7 +88,7 @@
       "timestamp": "Nov 24, 2026"
     },
     {
-      "id": "web-3891470685310029998",
+      "id": "web-5501610658946124450",
       "title": "Bambu’s five-nozzle P3C is cheaper than the H3C, but more hands-on - Mezha.net",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -98,7 +98,7 @@
       "timestamp": "Nov 24, 2026"
     },
     {
-      "id": "web-5084168126714586135",
+      "id": "web-6376891971258813444",
       "title": "Bambu Lab H3C Launched As A Nine-Tool Third-Generation Desktop 3D Printer - Pokde.Net",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -108,7 +108,7 @@
       "timestamp": "Nov 24, 2026"
     },
     {
-      "id": "web-5938109153741518214",
+      "id": "web-1305586831787811178",
       "title": "Bambu Lab's Nine-Tool H3C Is RM12,999 in Malaysia - ProductNation Malaysia",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -140,7 +140,27 @@
   ],
   "general_articles": [
     {
-      "id": "web-3357936875353989027",
+      "id": "web-693311906350299035",
+      "title": "Simplify3D 6.0 Can Cut Support Material and Print Time by Half - 3D Printing Industry",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Simplify3D 6.0 Can Cut Support Material and Print Time by Half&nbsp;&nbsp;3D Printing Industry",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONV9BcVBWMnVkbnRrdlE5OHFRUUlxR2l3NTBGczdvY3hKTjFacU9EazhJNFFIR1ozei1rVWw4V3plRkFJXzNrOUNXLXpUU2NWSlVfaTl2THRYam9oemp4VG93QzVJbjhNNHNONmJvMDFTYTRmemhfTGVmWnUyOXVwbTk1WFpRaVVkN3lIdGRwSTAzTHVtUVpYVl9vTkY5ekFrazlkUDVjcExrQQ",
+      "timestamp": "Nov 30, 2026"
+    },
+    {
+      "id": "web-6139933744549512833",
+      "title": "Last chance for Bambu Lab deals: some 3D printers are selling out! - Creative Bloq",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Last chance for Bambu Lab deals: some 3D printers are selling out!&nbsp;&nbsp;Creative Bloq",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXlDYzE0LUJqWW9kMnNvVXNpb1VEMUVJRm15SnVIMV9Fa3lYTGtjUzdVcno1TzB1WV9uQTY0SGI1Q2pvTTgzWVR6LXV2VE5HTkYtc3M0ZHVrOFlSb2pfdnRzb2NodWJ5VUlHWkw4aW9PbkdfNXNDNGx5MTJTbkZldjRqd2FyaG9HUE9DXzhHVnFHQXpJUEdabzFsZFdPSnRk",
+      "timestamp": "Nov 29, 2026"
+    },
+    {
+      "id": "web-7079634648556480654",
       "title": "Bambu Lab Enters 3D Scanning With $1,699 S1 and Free Pro Editing Tools - 3D Printing Industry",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -150,7 +170,47 @@
       "timestamp": "Nov 28, 2026"
     },
     {
-      "id": "web-4192471883050028351",
+      "id": "web-2482528305631269057",
+      "title": "Bambu Lab Launches P3C with Flagship Technology at Half the Price, Plus MakerKids - 3DPrint.com",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Bambu Lab Launches P3C with Flagship Technology at Half the Price, Plus MakerKids&nbsp;&nbsp;3DPrint.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVG9QemRfdUxlTlZZMVJScEM3WkxiYVllS1NqejJWOGU1cHpXNzdxT0dlc1o3T1dUcmJHRUZzMFNnY19lZ3IxWEtEVE1iVVcyQXdrVHZZWVNLSEdHeVZQY3c0cVJXWnR4VHhncko3RUxnbl9vSnV6SzdmOG5lUmFrclI5Y2JNa1ZoSzBtcXlWTWZaRWlVWWhjdkdiSk9KMWtETno1bmVqM21SRGV3NXVKVUUxdmNnaU1fWUdYVlFlONIBxAFBVV95cUxPRUxaZzNzRXIyRDVyVGlmZE1rR282TEhxUDQ2UHdhX3Q4MEZLVWlQY01TVXNmREhRQWdrcjVXeldRUXpOYU53OEE0WklZX3lNS1pTMGFMbUlMUEhrZkh6Q0ZFdjk2dkN3MHFuNklhNzhmUnpzSjBhTkQ2XzVpWHppWkViRWRpcWJPb3V5SkZCSHliVUJEbHJ0ZW9xMFJYVnQ4Vzl4M2k0blNVaXdaaDEycDlQOWFhSW52V0dJbDRudnNjclE3",
+      "timestamp": "Nov 28, 2026"
+    },
+    {
+      "id": "web-6552361644411937659",
+      "title": "Attention Harry Potter Fans – Learn How to Make a 24k Golden Snitch - 3dprinting.com",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Attention Harry Potter Fans – Learn How to Make a 24k Golden Snitch&nbsp;&nbsp;3dprinting.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc3lTLUFZMjdHMlRBQUVDeFAxdTVhLTB1QWg1dG96NWlZa1JRdkhMc3VlaC1JNG5LSlEzS1VqaVB4aHRrYkZvTWtvSHRHS05KT1VRdF92M0FESFBnWUZCMWstdWI4MjJUZDB0djFSTENaOF9tWk4wZWVPTlljeE14YlRYcXhCRnlCZGZjM3RzLXF0NG5yS3htbFpISQ",
+      "timestamp": "Nov 28, 2026"
+    },
+    {
+      "id": "web-2268046315302742583",
+      "title": "Which Bambu Lab Printer Should You Buy? Every Model Compared - All3DP",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Which Bambu Lab Printer Should You Buy? Every Model Compared&nbsp;&nbsp;All3DP",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1QUlGb0NmbTFWaU14eEdZMnhHVjZBb2hVTjA1Si1oYXZTUVdOS1lyeG54bXdXYjZ4dGg1TktsRmRBQW9pSXczMEczcG1aWW8tMWxaTU9MUHR2UThpTjkyX3lKeEJkSmFxSzVQd3dFSQ",
+      "timestamp": "Nov 27, 2026"
+    },
+    {
+      "id": "web-8558115010731254437",
+      "title": "Black Friday 2026: Bambu Lab X2D for €549 – 3D Printing Deals at a Glance (Update) - 3Druck.com",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Black Friday 2026: Bambu Lab X2D for €549 – 3D Printing Deals at a Glance (Update)&nbsp;&nbsp;3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGFSSlBJR1pWc29vWVluMy1sN0gxNDNpMUFkTkFrZWlsLVNfNXBtZktzZWFyaEpyd3dKc09TTnBNSE5yMnRKVzZCVEc3QV9hZjlRQm1XcHY5OUJTLWlpN05tWWJIOW9FckFfeTh2YjBTMG0tV0c0OS14bmZQdUx3LWxUMTBWeHd6cXBfMGE4YTVtVHhlcHA4eGY0bGs5QjVMbVVpYg",
+      "timestamp": "Nov 27, 2026"
+    },
+    {
+      "id": "web-7529815477981214217",
       "title": "Bambu Lab S1 Handheld 3D Scanner Goes on Sale at $1,699 - https://3dprinting.com/",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -160,7 +220,7 @@
       "timestamp": "Nov 26, 2026"
     },
     {
-      "id": "web-1946565541062576335",
+      "id": "web-3873087201976483093",
       "title": "Bambu Lab P3C: Flagship 3D Printing Speed For Under Half The Price? - Ubergizmo",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -170,7 +230,7 @@
       "timestamp": "Nov 26, 2026"
     },
     {
-      "id": "web-7453142672963389128",
+      "id": "web-8197701135073242328",
       "title": "The Bambu-ification of 3D Scanning Is Here: Bambu Lab’s S1 Costs $1,699 - All3DP",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -180,7 +240,7 @@
       "timestamp": "Nov 26, 2026"
     },
     {
-      "id": "web-8125425638041891509",
+      "id": "web-5246657833676293048",
       "title": "S1 3D: Bambu Lab launches first 3D scanner - develop3d",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -190,7 +250,7 @@
       "timestamp": "Nov 26, 2026"
     },
     {
-      "id": "web-5497359046273645061",
+      "id": "web-914336861105179799",
       "title": "Mike Lake’s 3D-Printed Porsche GT3 RS Replica Costs AU$91,000 - https://3dprinting.com/",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -198,66 +258,6 @@
       "summary": "Mike Lake’s 3D-Printed Porsche GT3 RS Replica Costs AU$91,000&nbsp;&nbsp;https://3dprinting.com/",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYnNlck42T0xGOEpENlpWRldfODVXNm1aNE1VR2dLbnFMUnlJaVNycUF0TTltOVd6bmprY3VpUG9hMHFLVC13R3B4dFp5WThGV0JmVUk0ZWs5cVQ2NVJvVHJOdGx3SEpNay1XTV8xLTFwNGprZUp6QldJNFl3RDRaNFlxakptYVRNY1l0RXNwRHE",
       "timestamp": "Nov 26, 2026"
-    },
-    {
-      "id": "web-2303869303726496075",
-      "title": "Bambu Lab S1 wireless 3D scanner targets beginners with 34 laser lines - Mezha.net",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "Bambu Lab S1 wireless 3D scanner targets beginners with 34 laser lines&nbsp;&nbsp;Mezha.net",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NLUdCWG5VaHN3OXZxcHpRWndOWlJ3YjExdTVXeGxTbUYxa18zWktEODF2blVzb1pvdm1pVm53ZFdEamZFZkNnTmhRT3ZPb2xwd2dpRWJiMjdEWDRaOFp1a29PSmx3R190QVliLTNnVHN6V2h4N3VBUmFMWQ",
-      "timestamp": "Nov 26, 2026"
-    },
-    {
-      "id": "web-6257498618955244363",
-      "title": "Bambu Lab S1: Wireless 3D scanner with touchscreen and 34 laser lines aims at beginners - Notebookcheck",
-      "source": "FCC & Patent Registry",
-      "category": "Priority Radar",
-      "target": "Bambu Lab",
-      "summary": "Bambu Lab S1: Wireless 3D scanner with touchscreen and 34 laser lines aims at beginners&nbsp;&nbsp;Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUGRDYlNfYThTXy15a1FxbWVMeGwtNzBKU3ZfLUpnSFpyT0JIMXBXcjJOMWpPSzA4S25TTjNQMFdXRlllN3JFalJmMGNNYkR3bF9rRnpKU082TE9STGR0UzJSdHhEMTRwclpyU0xaTHJJRnk3OTRGYWNadGtwazNHSS1zRV9ESGpEcXNfVlVMRDVEX3pJaFlTZE43R3VjcEMtNW9MQnJhSVRXX2phcU9fcXFPM3lpUnMyLXNZdV9jTUtJV3VUeGliZUY3Yw",
-      "timestamp": "Nov 26, 2026"
-    },
-    {
-      "id": "web-7867599522714861295",
-      "title": "Bambu Lab Formnext 2026: P3C was announced later - NeoTeo",
-      "source": "FCC & Patent Registry",
-      "category": "Priority Radar",
-      "target": "Bambu Lab",
-      "summary": "Bambu Lab Formnext 2026: P3C was announced later&nbsp;&nbsp;NeoTeo",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xVk9xdVU5amN0VjVRMlZkWDdnRzBUQlotVmU3T3plMXR2cVJrZkdnVUxWWkhRVHZLb0dNZ0V6ZzNUWGFqTkU0WXlKZ0RMRFF5eXdnNGhGTllhazJlbXBPeVFJR1JITmdwSEpsa0JhejAxRU01ODRZdQ",
-      "timestamp": "Nov 26, 2026"
-    },
-    {
-      "id": "web-780061309094900866",
-      "title": "Bambu Lab S1: Manufacturer’s first 3D scanner costs €1,699 - 3Druck.com",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "Bambu Lab S1: Manufacturer’s first 3D scanner costs €1,699&nbsp;&nbsp;3Druck.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNjdmLXVTWEtxUTljeTk0OXhpUlZ6VnMtM1lUblE4bl83ckRFVlNfUlpCOGlqTTlkbkpodVc3b2VBS0JiYVpvbzd0RWNSeTl2M3RrczBZTnpQZUFOZlVndldfSjRYcGZLMGc4Ulh6anVvRGM2enllQkJwODMtMlBiclhJSEZBZ2dUOHlXanFyaUFSdXpSVmtzc19pX2hNeHVnUF9HazAyOA",
-      "timestamp": "Nov 26, 2026"
-    },
-    {
-      "id": "web-9207256950436143836",
-      "title": "SIMA San Diego Trains Sailors to 3D Print Missing Ship Parts - https://3dprinting.com/",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "SIMA San Diego Trains Sailors to 3D Print Missing Ship Parts&nbsp;&nbsp;https://3dprinting.com/",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFpnUG5fN0lFWndtM0FTWDdkZWozcVdUdEpxUFJweXhxT08zTzhDc213QkhicDNIbHktcVNrbXJoNDhKNnc3elhfdncybm9sSWJveFhiSEtabjFwM1FiV1hfWDF6RDhSR2EzMUpPZlZkQmkyZ1NjTUFLSmFPQ1ZBbVZtNC1ZNDY1N2I2cWV5b1FGYmc",
-      "timestamp": "Nov 26, 2026"
-    },
-    {
-      "id": "web-410187210923733631",
-      "title": "Black Friday 2026 3D printing deals: printers, scanners, filament and upgrades - 3D Printing Industry",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "Black Friday 2026 3D printing deals: printers, scanners, filament and upgrades&nbsp;&nbsp;3D Printing Industry",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMWlkUlp6MjdsMUFfa0lSQ2hZNkhWU3Niak1NVFpiNXhYOUY4QmNSdHR2d3FIZEdGdEJza0ZzTFFNRjFfNmFsalB3YjVxQWRVUUFYbTFiYy1uOEp3czY3TTFlV0FxemFud1RSOExqNnJQdWEzdHY2UGJtMUFocVNfdXVNclNucTVFN2VwV3Z3X0Z5bndfdHJJb2NaTjJLTUp5QVhlc0hSVUstRmJrakJSaHQtWFlGMnBJSms0",
-      "timestamp": "Nov 25, 2026"
     }
   ],
   "reddit_articles": []

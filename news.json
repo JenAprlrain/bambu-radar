@@ -1,26 +1,26 @@
 {
-  "scan_iso": "2026-12-05T18:49:12.687125+00:00",
-  "last_updated": "December 05, 2026 at 06:49 PM UTC",
+  "scan_iso": "2026-12-06T18:45:29.709932+00:00",
+  "last_updated": "December 06, 2026 at 06:45 PM UTC",
   "live_daily_prints": [
     {
-      "name": "Christmas Woodstock - Charlie Brown Kit | No Supports, No AM",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/39da31b1-938b-4102-91b6-bf4c1ad2c31b/Image%202.png",
-      "url": "https://thangs.com/m/1672240"
+      "name": "Trending Model Showcase #1",
+      "img": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&auto=format&fit=crop&q=80",
+      "url": "https://thangs.com/browse/trending"
     },
     {
-      "name": "Enchanted Luna Moth Lamp",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/7f1038fe-4e5d-47bf-8996-1fbe9ed376ba/Illuminated%20Moth%20Lamp%20on%20Antique%20Table.png",
-      "url": "https://thangs.com/m/1672040"
+      "name": "Trending Model Showcase #2",
+      "img": "https://images.unsplash.com/photo-1615992174118-9b8e9be025e7?w=800&auto=format&fit=crop&q=80",
+      "url": "https://thangs.com/browse/trending"
     },
     {
-      "name": "Not So XL Accessory pack",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/b52cea7f-e280-4de6-9b0b-3f40e158b684/Screenshot%202026-12-02%20at%2016.24.17.png",
-      "url": "https://thangs.com/m/1672133"
+      "name": "Trending Model Showcase #3",
+      "img": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&auto=format&fit=crop&q=80",
+      "url": "https://thangs.com/browse/trending"
     },
     {
-      "name": "KNITTED CHRISTMAS REINDEER / COZY CHRISTMAS DECOR / MODERN C",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/46930be2-c2c6-4787-b95b-9ae2a136150d/2.png",
-      "url": "https://thangs.com/m/1667355"
+      "name": "Trending Model Showcase #4",
+      "img": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&auto=format&fit=crop&q=80",
+      "url": "https://thangs.com/browse/trending"
     }
   ],
   "youtube_videos": [
@@ -48,7 +48,7 @@
   ],
   "priority_articles": [
     {
-      "id": "web-5613573632094040631",
+      "id": "web-8486533901592687939",
       "title": "Bambu Lab introduces a nine-tool H3C 3D printer in India for complex prototypes and multi-material projects - HT Tech",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -58,7 +58,7 @@
       "timestamp": "Dec 04, 2026"
     },
     {
-      "id": "web-3142872287724200343",
+      "id": "web-8830549310558071566",
       "title": "Bambu Lab H3C Unboxing & Setup: Let's Get Printing! - Yahoo",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -68,7 +68,7 @@
       "timestamp": "Dec 03, 2026"
     },
     {
-      "id": "web-606773399584101811",
+      "id": "web-7885167203083651497",
       "title": "Bambu Lab launches H3C, its first third-generation 3D printer, in India at Rs 3,69,999 - Business Upturn",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -78,7 +78,7 @@
       "timestamp": "Dec 02, 2026"
     },
     {
-      "id": "web-6435536340345858618",
+      "id": "web-1510669354188894314",
       "title": "Bambu Lab Launches H3C Nine-Tool Multi-Material 3D Printer in India With Sub-6-Second Material Changes - Gadget Bridge",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -88,7 +88,7 @@
       "timestamp": "Dec 02, 2026"
     },
     {
-      "id": "web-5569988439182254379",
+      "id": "web-8052552018178688711",
       "title": "Bambu Lab’s New 9-tool H3C 3D Printer Hits India at ₹3,69,999 and it Finally Fixes Multi-color Waste - Smartprix",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -98,7 +98,7 @@
       "timestamp": "Dec 02, 2026"
     },
     {
-      "id": "web-794232629632022335",
+      "id": "web-6404110599315682634",
       "title": "Bambu Lab H3C Launched in India at ₹3,69,999: Price & Specs - Geekman",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -108,7 +108,7 @@
       "timestamp": "Dec 02, 2026"
     },
     {
-      "id": "web-2789185827188289268",
+      "id": "web-8487643142805273579",
       "title": "Bambu Lab H3C 3D Printer Launched in India With Nine-Tool Multi-Material Printing - MySmartPrice",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -118,7 +118,7 @@
       "timestamp": "Dec 02, 2026"
     },
     {
-      "id": "web-498062229654550342",
+      "id": "web-552800670556238390",
       "title": "Bambu Lab's H3C lets Indian makers combine nine materials and colours in one print - t2ONLINE",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -128,17 +128,7 @@
       "timestamp": "Dec 02, 2026"
     },
     {
-      "id": "web-9098159691352105944",
-      "title": "Bambu Lab H3C launched in India at ₹3,69,999 with nine printing tools - Gogi Tech",
-      "source": "FCC & Patent Registry",
-      "category": "Priority Radar",
-      "target": "H3C",
-      "summary": "Bambu Lab H3C launched in India at ₹3,69,999 with nine printing tools&nbsp;&nbsp;Gogi Tech",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zX0lxOHJJdXNsMHkxbEVXV0UxbktGajR1UmhvY1EtRkttb0tGUFpFaTRhdXNCaXB0aVJvXzBqQkR0MklUVmN4X1VwUWQybEJRejNic2hMY9IBXEFVX3lxTFBibUg5SWlvV3hfa3ZRTlRzS3c5aW9MOHlhQ0VnV1ozZTFXcjJTVW9wLUpEcmRmTW9IZEpwRXhKS0szWHpQdGY0YjF0QTlwX0N5V3dMd0VmSGxHMDdr",
-      "timestamp": "Dec 02, 2026"
-    },
-    {
-      "id": "web-6257393981657570867",
+      "id": "web-5429699556228581638",
       "title": "Bambu Lab H3C nine-tool multi-material 3D printer launched in India - FoneArena.com",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -148,7 +138,7 @@
       "timestamp": "Dec 02, 2026"
     },
     {
-      "id": "web-153278532044468512",
+      "id": "web-2803328336413713635",
       "title": "Bambu Lab launches its first third-generation desktop 3D printer, the H3C, in India at Rs 3,69,999 - The Times of India",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -158,7 +148,7 @@
       "timestamp": "Dec 02, 2026"
     },
     {
-      "id": "web-4483603584109755546",
+      "id": "web-4577518018181379743",
       "title": "Bambu Lab H3C 3D printer launched in India at Rs 3,69,999: Features and more - Moneycontrol.com",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -168,23 +158,23 @@
       "timestamp": "Dec 02, 2026"
     },
     {
-      "id": "web-5409530229189498514",
-      "title": "Bambu Lab H3C Launched As A Nine-Tool Third-Generation Desktop 3D Printer - Pokde.Net",
-      "source": "FCC & Patent Registry",
-      "category": "Priority Radar",
-      "target": "H3C",
-      "summary": "Bambu Lab H3C Launched As A Nine-Tool Third-Generation Desktop 3D Printer&nbsp;&nbsp;Pokde.Net",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Bc25TYnVQdGZDZVZWN3FWeEp2QUI2M2lXLUlUdXlNdHRYUlIxUWpJc2FLbThaY004WTl6bnJ6dHNDRGdaRGtHM2V1UWxTdjJ5RFRTeXhodkZkZUloRExYRTF1OFR4Mm8",
-      "timestamp": "Nov 24, 2026"
-    },
-    {
-      "id": "web-5789791238571636568",
+      "id": "web-3298390825991680176",
       "title": "Bambu Lab shows off H3C tool changer, first laser at Formnext 2026 — Prusa Research, Snapmaker, Creality, Elegoo, Anycubic, and Flashforge also on display - Tom's Hardware",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
       "target": "H3C",
       "summary": "Bambu Lab shows off H3C tool changer, first laser at Formnext 2026 — Prusa Research, Snapmaker, Creality, Elegoo, Anycubic, and Flashforge also on display&nbsp;&nbsp;Tom's Hardware",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPTlhoeGpiSjZYTzBhOVdJRnVmbnk4YUl6S2JLbmxRRnFhX0w0cmg0SFhxOHh5UHhpRVlaZ3dDZ2pSVFR4UFphd3FWRWVlTjlJdndMMjhuYi1YbVI5UnNCV3NCdnV0b1VfZzNuVkRiQVM4ak9GdnhVczFpTk83QWpOXzVJczRyeWdVTUp4cnEzVl96OVlDbUxYMFBaWGtpd2dlQ3psTkhIS2NpVkozT3ljUEdPNVJuNU5UbUg0RUNTTFl1S0NvTnZjbjVMRWxhb2lNNkdrQnVibFdFN05ybThEV1lHVUJ2MTBwYmJ0Q3BCZVVLa0FYUHZ3aENpOVoxR0VSc0NuSEF6QjhYcFB6N0h3c05ENTE0Zw",
+      "timestamp": "Nov 24, 2026"
+    },
+    {
+      "id": "web-4198709235019812178",
+      "title": "Bambu Lab H3C Launched As A Nine-Tool Third-Generation Desktop 3D Printer - Pokde.Net",
+      "source": "FCC & Patent Registry",
+      "category": "Priority Radar",
+      "target": "H3C",
+      "summary": "Bambu Lab H3C Launched As A Nine-Tool Third-Generation Desktop 3D Printer&nbsp;&nbsp;Pokde.Net",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Bc25TYnVQdGZDZVZWN3FWeEp2QUI2M2lXLUlUdXlNdHRYUlIxUWpJc2FLbThaY004WTl6bnJ6dHNDRGdaRGtHM2V1UWxTdjJ5RFRTeXhodkZkZUloRExYRTF1OFR4Mm8",
       "timestamp": "Nov 24, 2026"
     },
     {
@@ -210,7 +200,47 @@
   ],
   "general_articles": [
     {
-      "id": "web-1686772675971462422",
+      "id": "web-720505538880971989",
+      "title": "Engineer Turns Google Chrome’s Offline Dinosaur Game Into a Physical Machine - https://gnyouth.net/",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Engineer Turns Google Chrome’s Offline Dinosaur Game Into a Physical Machine&nbsp;&nbsp;https://gnyouth.net/",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWtJVFZrRkFzU1Q1NHZLSmd0UDE4cEhWeWNXWUpqTkM5VjQxMW5yMWdMV1BCemVuU1B5TktDSGRNSDZqUG5vQ05QeVVoOE44cGRxV3kyaGREM0VzcXE0YmliUloxQXVtb21IOHpZenRWeEJRYzhtMmFxb3BIXzhwN2lVcG1aR0tfSDRPdDdDRjlmczZONEROWUtuVXA",
+      "timestamp": "Dec 06, 2026"
+    },
+    {
+      "id": "web-6127192321549067639",
+      "title": "Design 3D-printed parts with a smartphone and AI: nurb launches app for iPhone and iPad - 3Druck.com",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Design 3D-printed parts with a smartphone and AI: nurb launches app for iPhone and iPad&nbsp;&nbsp;3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc0tQbHczb3hLU2N4NGJyWUp4aXB5VDZOOUZ6MmFfNGloUlh2YUVDOVA2cHk5SWJ2ajRZdTcyZ2dLSlJWOXZHX25oYTBEZ0ZtdDB6eDgzc2daaEFfTFJrbW44VGtPRlpDY0dwWW5xSTJLWFpXb1dKS3VodVc1YmRrY1Q3Q2tweTJvSjdvMGhDcDBRMFVBemp5Rnd4V0dER3l6bDV1aWY1djE4bHh3Yy1HNHNTTHRCMDhkX0F0SnZEUFZtTWNqanc",
+      "timestamp": "Dec 06, 2026"
+    },
+    {
+      "id": "web-4402349973823286576",
+      "title": "Bambu Lab S1: Initial tests confirm the 3D scanner’s high accuracy - 3Druck.com",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Bambu Lab S1: Initial tests confirm the 3D scanner’s high accuracy&nbsp;&nbsp;3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IS0t5dDZmR3Z3MWtRRjlrZkhYU0pVSGkydHNyQ3QzWUVRZkYtenBCd1dSSVFhaTBYd2VZb2dEVlhDMGRXM2J6SFBJNGt3dlVOU2xtM0NZRTFWMXJLZktGMmpac05Kc0U2TTRQcEwtUHZUTE0",
+      "timestamp": "Dec 05, 2026"
+    },
+    {
+      "id": "web-2301823727394909054",
+      "title": "Can another competitor to Bambu Lab and Prusa still emerge in the US? - 3Druck.com",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Can another competitor to Bambu Lab and Prusa still emerge in the US?&nbsp;&nbsp;3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYVFaNmtmQzNfRkV6aWp5c014QndTdmsyLS1jOG50cUI3eFBfN1VaNG9ZSTR3VFQ0aGF1dHlPTm85TUVra0VCMUZqdmV1U0VEc2lGam5ua2hkMjg3ZkpvdFlCdDBoWlpRVXZwNWVGVmNaN1VmTWxPYlFDWC1weFZia2RQaVBRTVZnZU13TG44TGsySzNQeDNjbTBzc1h2WHFYWkxZNWZvclpaV0NOT2FldHNicTN6WkFZSEZmVWk1UQ",
+      "timestamp": "Dec 05, 2026"
+    },
+    {
+      "id": "web-5683787343733026593",
       "title": "Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts — bargain deals on Bambu Lab, Elegoo, and Creality printers, with filament and resin models and consumables on sale - Tom's Hardware",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -220,17 +250,7 @@
       "timestamp": "Dec 05, 2026"
     },
     {
-      "id": "web-1415834696884288522",
-      "title": "Kriovv Launches Desktop CNC Machine on Kickstarter - Wisevoter",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "Kriovv Launches Desktop CNC Machine on Kickstarter&nbsp;&nbsp;Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNalQ0bHhyT3RIbEpRSTEybDhlcm1BWHVGTl9CbjV4VDYxdWFUdmZ0Zm1HeHotSklaeFpPczhDaGVONVZGYmJSSUpOTnQ0eVBFUFVMcGR3Y0VTNmtCbGFCbnBiTXJjeDRVR0lWbERmM0wwUWRxVE11Y014a2tUTEF1dWo2bw",
-      "timestamp": "Dec 05, 2026"
-    },
-    {
-      "id": "web-33794199607815987",
+      "id": "web-3628680040308323416",
       "title": "Bambu Lab launches year-end sale with 3D printers starting at $199 - 3D Printing Industry",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -240,7 +260,7 @@
       "timestamp": "Dec 04, 2026"
     },
     {
-      "id": "web-5236169927871716973",
+      "id": "web-7550968632848089435",
       "title": "These Innovative Organic Vine Lamps Follow People With Radar - https://gnyouth.net/",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -250,7 +270,7 @@
       "timestamp": "Dec 04, 2026"
     },
     {
-      "id": "web-1766636437728029448",
+      "id": "web-8795626283346481044",
       "title": "3D Printing Farm: Windy Ridge Makers Cuts Production Times with Bambu Lab Printers - 3Druck.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -260,17 +280,7 @@
       "timestamp": "Dec 03, 2026"
     },
     {
-      "id": "web-1505467998175729568",
-      "title": "Xgimi Unveils MakeZen Laser Engraver With Projector - Wisevoter",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "Xgimi Unveils MakeZen Laser Engraver With Projector&nbsp;&nbsp;Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSGUxb3JEazNWUW80YzQ1bDdHZlNidE5hTDFzNE95NlNOMC1CcFB0ZnFaTnVyeHFrN19McWlrcG11ektNa09TVWxJalRpQm5vUk9zamVpNEpiRzBCZzA0Ml82T1c5NGxIRXNEWlVIRHJtaEdFQkstNWVBMnUyMThEbDE2TzNPZldwOVV5Ml9MTQ",
-      "timestamp": "Dec 03, 2026"
-    },
-    {
-      "id": "web-4177498793457745147",
+      "id": "web-1929621113178233826",
       "title": "Creality Launches 3D Printers at Michaels - Wisevoter",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -280,7 +290,7 @@
       "timestamp": "Dec 03, 2026"
     },
     {
-      "id": "web-278796458649001875",
+      "id": "web-1677401058359922692",
       "title": "Open Deck: ESP32-S3 display monitors up to eight 3D printers from Bambu Lab, Creality, Prusa, and Snapmaker - 3Druck.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -290,7 +300,7 @@
       "timestamp": "Dec 03, 2026"
     },
     {
-      "id": "web-6495241544910404098",
+      "id": "web-2993084489219297028",
       "title": "Best 3D printer deals 2026 — huge deals on Bambu Lab, Prusa, Creality, Elegoo, and more - Tom's Hardware",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -300,17 +310,7 @@
       "timestamp": "Dec 03, 2026"
     },
     {
-      "id": "web-2075328762464875696",
-      "title": "Cyber Monday Deals on Bambu Lab 3D Printers and Lasers - CNET",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "Cyber Monday Deals on Bambu Lab 3D Printers and Lasers&nbsp;&nbsp;CNET",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8td1VZaTk4X3FreXhfM25SS01vd0FQcGFnb185RHdaUVRxQ0x2WWNBbUFqRDN1R0ZYS1Vza0FrM1BpRzNzX2M2aVNmWm9KaElIaldxU1JhVU91TDNlbzdwbnNwU0o0YXBPTm9ITGRtVlA",
-      "timestamp": "Dec 03, 2026"
-    },
-    {
-      "id": "web-5590710316686488634",
+      "id": "web-9114299070227358012",
       "title": "Formnext 2026: Bambu Lab names IGO3D a top European partner - 3Druck.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -318,16 +318,6 @@
       "summary": "Formnext 2026: Bambu Lab names IGO3D a top European partner&nbsp;&nbsp;3Druck.com",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbTU3cHVfQ0tlRDY3enNyaS1STVhwa0NLVUhsbkJyVm5xLTFrN0dmcmI3aTMxZERHTmw4dmhTQ21FNlBWSnpTMGhOVUYwa2lMRzRybWJGamZTRUF4bEJsaEh5MnpCVEZtdFhiX2NwQXJmX1ZqWkl6THRMbmcwejVkekVObHBzdTA4T00yekVXZHhBSTRsR2JycHVxd3Ffb0VZTWk4",
       "timestamp": "Dec 03, 2026"
-    },
-    {
-      "id": "web-7434221996910604955",
-      "title": "The 6 Best 3-D Printers for 2026 | The Strategist - New York Magazine",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "The 6 Best 3-D Printers for 2026 | The Strategist&nbsp;&nbsp;New York Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZckItVldrdnZ5dVhVNFlDN0ZBTzlMMmxObWhzOFp2WThjQmdCS3k0MEJSRTdqY2V0SEM0eEYwYzlFMzU4UXUzZXlqRHRsQW9OaURQdGQwSzBMV1dlM2dJWDlIb0liVW9EMEE",
-      "timestamp": "Dec 02, 2026"
     }
   ],
   "reddit_articles": []

@@ -1,11 +1,11 @@
 {
-  "scan_iso": "2026-12-12T03:27:22.414037+00:00",
-  "last_updated": "December 12, 2026 at 03:27 AM UTC",
+  "scan_iso": "2026-12-13T02:04:04.923065+00:00",
+  "last_updated": "December 13, 2026 at 02:04 AM UTC",
   "live_daily_prints": [
     {
-      "name": "Jumping Frog",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/ef73bf94-fbe6-41c9-81cd-75d8f89ad3c2/JumpingFrog_34_3.jpg",
-      "url": "https://thangs.com/m/1671522"
+      "name": "XL Polar Bear for larger build plates above 320x320x320",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/93862918-554c-4cd1-a7a4-a28faac75b32/Screenshot%202026-12-11%20at%2012.36.59.png",
+      "url": "https://thangs.com/m/1678016"
     },
     {
       "name": "Launch Command Console — A Mechanical Prop with a Hidden Dra",
@@ -13,9 +13,9 @@
       "url": "https://thangs.com/m/1677485"
     },
     {
-      "name": "Cute Flexi Starfish (Toy, Keychain, Magnet) + Pirate version",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/1198a5e9-0663-4be5-bd59-2a2bfdab7721/Starfish_thangs.png",
-      "url": "https://thangs.com/m/1553837"
+      "name": "Toy Chash Register 3.9",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/dd73e6ba-7ff1-485d-ba0e-3f02e3494711/1718970099448.jpg",
+      "url": "https://thangs.com/m/1089820"
     },
     {
       "name": "Pet Center Multi Clicker Keychain Fidget Toy Bundle",
@@ -48,7 +48,17 @@
   ],
   "priority_articles": [
     {
-      "id": "web-4801690729051485648",
+      "id": "web-4037348369636979432",
+      "title": "150 hours with the Bambu Lab H3C: Is it worth upgrading to the nine-toolhead flagship? - Notebookcheck",
+      "source": "FCC & Patent Registry",
+      "category": "Priority Radar",
+      "target": "H3C",
+      "summary": "150 hours with the Bambu Lab H3C: Is it worth upgrading to the nine-toolhead flagship?&nbsp;&nbsp;Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUk5JZ3I5SWdxUGRaZDZxbkEyaWhHSXlBOVVjV2FoMnllUFM2dllIaExSQ0NXNmg0UmV3RExhQjltX2ZqUFFYY0xkbkhtdHpna3F6TXdZZzBzVFhuZGpzcWotbG5mOUlzLU9sMlk0NGdpRTFmYWdXX3JaWVp2UXZpckwteWJ6NzZyaWV2T0kyTHZDMy1waG5HYnNvZEJjaFdxNE9UaUh2UW9pQ2lTc1hudmVnU2h1S3ZVcGRhMU1oZEhXUW1tVWc3Ng",
+      "timestamp": "Dec 12, 2026"
+    },
+    {
+      "id": "web-1981715620128847197",
       "title": "With Nine Toolheads, the Bambu H3C Makes Things Most Consumer-Grade 3D Printers Can’t - Popular Mechanics",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -58,7 +68,7 @@
       "timestamp": "Dec 10, 2026"
     },
     {
-      "id": "web-798898435531353664",
+      "id": "web-6688012701573988968",
       "title": "Bambu Lab H3C Unboxing & Setup: Let's Get Printing! - Yahoo",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -68,7 +78,7 @@
       "timestamp": "Dec 03, 2026"
     },
     {
-      "id": "web-8354328375783692539",
+      "id": "web-8905576849093237532",
       "title": "Bambu Lab launches H3C, its first third-generation 3D printer, in India at Rs 3,69,999 - Business Upturn",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -78,7 +88,7 @@
       "timestamp": "Dec 02, 2026"
     },
     {
-      "id": "web-550440516869684336",
+      "id": "web-6095097837924366525",
       "title": "Bambu Lab H3C Launched in India at ₹3,69,999: Price & Specs - Geekman",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -88,7 +98,7 @@
       "timestamp": "Dec 02, 2026"
     },
     {
-      "id": "web-8081339324135642881",
+      "id": "web-7168161435120700370",
       "title": "Bambu Lab H3C 3D Printer Launched in India With Nine-Tool Multi-Material Printing - MySmartPrice",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -98,7 +108,7 @@
       "timestamp": "Dec 02, 2026"
     },
     {
-      "id": "web-2454021927756849418",
+      "id": "web-5671350805781959043",
       "title": "Bambu Lab H3C nine-tool multi-material 3D printer launched in India - FoneArena.com",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -108,7 +118,7 @@
       "timestamp": "Dec 02, 2026"
     },
     {
-      "id": "web-9028236186054049054",
+      "id": "web-8381015805840520760",
       "title": "Bambu Lab launches its first third-generation desktop 3D printer, the H3C, in India at Rs 3,69,999 - The Times of India",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -140,7 +150,17 @@
   ],
   "general_articles": [
     {
-      "id": "web-1220661774202961837",
+      "id": "web-3629505610123807296",
+      "title": "Bambu Lab Launches P3C 3D Printer Worldwide for $1,149 With Seven-Tool Changer - Wisevoter",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Bambu Lab Launches P3C 3D Printer Worldwide for $1,149 With Seven-Tool Changer&nbsp;&nbsp;Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xVmpET2xKZFBiUG9EVk1vT1p5ZkNuWk5GMTNlQkVSa1hUM2RMaHI4U2xJUFV0VXNUTGlNU3hzMHFmcDQxVmRNenNrMnNnTG9TdkpudWVpSDl5cndDdDBQNnpnSHFfS0Z0MVFYR0ZUc21Qb1pYb2dpYkdn",
+      "timestamp": "Dec 11, 2026"
+    },
+    {
+      "id": "web-1217982706444817606",
       "title": "Bambu Lab’s New P3C 3D Printer Brings High-End Tech in a Cheaper Package - CNET",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -150,7 +170,17 @@
       "timestamp": "Dec 11, 2026"
     },
     {
-      "id": "web-6201307157424272590",
+      "id": "web-3278753882540987782",
+      "title": "Chinese university hospital uses desktop 3D printers for neurosurgery - 3Druck.com",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Chinese university hospital uses desktop 3D printers for neurosurgery&nbsp;&nbsp;3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOczV2RlZoR01oS1FYSk9WVzdvN3FvNEl1ZEdsR1U0NlBZeE9TVnNONzdjblFIdXJ4RDI4Z3U2Y0FtVndlMmVLWnRxVm4wQm54RmdOcklIUnN1bXdMSmlsMGhudWFPdjU2VjVYRkJ4S3BPSVJOYXVCaXdYVktIR0xZTlBYajdXLXNsY1lyaF94VmttUEs0QV9iYXMtekJtREdsMTlnR0xoSXFiXzFtalFIOVBR",
+      "timestamp": "Dec 11, 2026"
+    },
+    {
+      "id": "web-8175584142111791447",
       "title": "Xiaomi 18 Brings Pro-Grade Camera Hardware to the Compact Flagship Tier - Gadget Review",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -160,7 +190,7 @@
       "timestamp": "Dec 10, 2026"
     },
     {
-      "id": "web-6915835658709891158",
+      "id": "web-8665583391732348432",
       "title": "This 3D-Printable Computer Mouse Lets You Control Your PC With Your Foot - Gadget Review",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -170,7 +200,7 @@
       "timestamp": "Dec 10, 2026"
     },
     {
-      "id": "web-810532469415911303",
+      "id": "web-7419828018245794774",
       "title": "Building a Custom RC Hovercraft from Scratch - 3dprinting.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -180,7 +210,7 @@
       "timestamp": "Dec 10, 2026"
     },
     {
-      "id": "web-2550999002818740256",
+      "id": "web-450979542413033306",
       "title": "A modder designed a 3D-printable mouse you operate with your foot, and the files are free - TechSpot",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -190,7 +220,7 @@
       "timestamp": "Dec 10, 2026"
     },
     {
-      "id": "web-5899366328735665069",
+      "id": "web-4234998701304050098",
       "title": "Best 3D printer deals 2026 — huge deals on Bambu Lab, Prusa, Creality, Elegoo, and more - Tom's Hardware",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -200,17 +230,7 @@
       "timestamp": "Dec 10, 2026"
     },
     {
-      "id": "web-330381571762139190",
-      "title": "Bambu Retina -open source Animated Eye for Bambu Lab A1 - Hackster.io",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "Bambu Retina -open source Animated Eye for Bambu Lab A1&nbsp;&nbsp;Hackster.io",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUWhKYjk2WXgtMEF4U01RcWxKVUQ2ZE03ZDZFRlhjdTFUWlR4NmpfQWt2MnBCNHdiZVRJZk4zMllkUVN6ZGVkRGpkU09CMUpZQ1BrLXhEYzdNUUR4RVdhUmc3c3BNNVZ3OUhrOXVJbHFqeTBkRWpaUjdhOXo2TU9tdl9oUGU2VnAwNVh2MGRNZzdvMDdGalE",
-      "timestamp": "Dec 09, 2026"
-    },
-    {
-      "id": "web-2658377512895992598",
+      "id": "web-7732223005302490575",
       "title": "I tested 10 different 3D printers in 2026 and my favorite surprised even me - How-To Geek",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -220,7 +240,7 @@
       "timestamp": "Dec 09, 2026"
     },
     {
-      "id": "web-301588445812827508",
+      "id": "web-8164061952378664633",
       "title": "Bambu Lab to open its first authorised store in Singapore on 18 December - Tech Edition",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -230,7 +250,7 @@
       "timestamp": "Dec 09, 2026"
     },
     {
-      "id": "web-175670357052963450",
+      "id": "web-6215395646326895070",
       "title": "3D-Printed Arm Prostheses: Open-Source Project Supports People in Uganda - 3Druck.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -240,23 +260,13 @@
       "timestamp": "Dec 09, 2026"
     },
     {
-      "id": "web-843844106302142269",
+      "id": "web-3921326869097645565",
       "title": "Rancho Los Amigos Lab 3D Prints Custom Cuffs So People Can Cook, Hike and Fish Again - https://3dprinting.com/",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
       "target": "Bambu Lab",
       "summary": "Rancho Los Amigos Lab 3D Prints Custom Cuffs So People Can Cook, Hike and Fish Again&nbsp;&nbsp;https://3dprinting.com/",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaC05VWtzRC04Y2dUTjZXbGZTdGxPR1FPT2FIVExWbU0wZ1RNb2tnOHNSWEM4QTZOSDNILVVxTW5Wd25VaUNqS0V4NFFhQ29MUXVoeG5TOVltWWlfM3hPYVc5aFQ5WGV3WHFzdXRacW9uOVM0eUVLMnVEM1A1LUFIMzREWEVNZGc5UGc4alZObUhlMDNDQ0RuRk9Uc1lYdGxtSl83ckdKUU42dmdQWm5Kem5R",
-      "timestamp": "Dec 09, 2026"
-    },
-    {
-      "id": "web-8208070101736611998",
-      "title": "Textured 3D Models for Multicolor Printing: Free Tool Generates Pre-Painted 3MF Files - 3Druck.com",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "Textured 3D Models for Multicolor Printing: Free Tool Generates Pre-Painted 3MF Files&nbsp;&nbsp;3Druck.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUzhrYWZlWUxoWnZPdlZFZGlVSzFxQzNGZ1VZaEhySkpoVVFFNVl3N1d6UUJsZ0RTYnFiZzFOMFVJWVNXTjBNUFdtY1M4dkRxRzJoT0psVmctXy1Wel81NVZ6N09xNkRZemRxZG42ZkVhR1poWnBCa2IzSmFoUTZXV0pDZEVFVG1xbXlwM0lGbFRhLTNVa1R4anRmeWhOUEZhU2dMSENDMDFjU3owdVA2LWJJczViLWNHX05vVlJHMlRiMTA",
       "timestamp": "Dec 09, 2026"
     }
   ],

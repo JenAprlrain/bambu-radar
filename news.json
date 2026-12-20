@@ -1,26 +1,26 @@
 {
-  "scan_iso": "2026-12-19T15:29:27.079436+00:00",
-  "last_updated": "December 19, 2026 at 03:29 PM UTC",
+  "scan_iso": "2026-12-20T15:42:38.438440+00:00",
+  "last_updated": "December 20, 2026 at 03:42 PM UTC",
   "live_daily_prints": [
     {
-      "name": "MEMORY BOOK | PHOTO ALBUM",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/7010867c-beeb-4c04-a859-afd52a9261ce/photo_2026-01-08_14-48-03.jpg",
-      "url": "https://thangs.com/m/1495468"
+      "name": "Retro Rocket Night Light Lamp V2",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/b538fbe7-7e3e-44ca-8563-ef7c19432351/1d40b0db8cc84fc69844159d91d89108.png",
+      "url": "https://thangs.com/m/1683253"
     },
     {
-      "name": "Cute Flexi Starfish (Toy, Keychain, Magnet) + Pirate version",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/1198a5e9-0663-4be5-bd59-2a2bfdab7721/Starfish_thangs.png",
-      "url": "https://thangs.com/m/1553837"
+      "name": "Smallmouth Bass - Articulating Bass Fish",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/ba03d372-2c60-40d0-9bd6-95dfc1f89e5e/IMG_2250.jpeg",
+      "url": "https://thangs.com/m/1683951"
     },
     {
-      "name": "PAWZONE: MODULAR WALL ORGANIZER",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/e5ff0e3a-ae17-4923-9a49-78073b9a181f/IMG_7365.JPG",
-      "url": "https://thangs.com/m/1493148"
+      "name": "Tiny Feathered Raptor",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/0e408a50-7b71-41a4-a6c3-c001c409725e/r2.png",
+      "url": "https://thangs.com/m/1675794"
     },
     {
-      "name": "Butterfly Plant Support Clips | Orchid Stem Clips (3 Designs",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/a7fa37e3-c085-4e6b-b134-b6781e1831c6/DSC01412.JPG",
-      "url": "https://thangs.com/m/1676173"
+      "name": "Pet Center Multi Clicker Keychain Fidget Toy Bundle",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/14630076-f645-40e9-9555-c1559966ec86/IMG_8844.jpg",
+      "url": "https://thangs.com/m/1676424"
     }
   ],
   "youtube_videos": [
@@ -48,7 +48,27 @@
   ],
   "priority_articles": [
     {
-      "id": "web-6902304540109599149",
+      "id": "web-4972523241899436614",
+      "title": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers - PCMag",
+      "source": "FCC & Patent Registry",
+      "category": "Priority Radar",
+      "target": "H3C",
+      "summary": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers&nbsp;&nbsp;PCMag",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZFFIcW9VcmxFYVpnV3drM3J3Tm5DZHIzQWlLbGZvY1lqZmdQUDBpN19yWVM1azY4SGxZN0JHZ05qRXl3Y2FkaVIxTmpyR3VLU1NJSG1R",
+      "timestamp": "Dec 19, 2026"
+    },
+    {
+      "id": "web-2515577215262855906",
+      "title": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers - PCMag Middle East",
+      "source": "FCC & Patent Registry",
+      "category": "Priority Radar",
+      "target": "H3C",
+      "summary": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers&nbsp;&nbsp;PCMag Middle East",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcjJSZ2NOUmt1c1E5Z2MzVGF1cmNiTWpSSXlnX3Q5MTk0MHUycVV5c1FDOTlzTDZESWRyM1ZnWHA2S2lfVkFuZmJwZjdwZEZ6S0RvVk1JS0h2WWtBR01uZXZzdS1NZzFTdEVCTGJ5RkYxRmYtbV9PbWs0Mnd5ZG5lSGNVZWJsYVM0R3hWTWhZWDhPVnl1am9qMS1IOHY3V2FEZFJPemNiQTV4YU4yMUFRcGl3",
+      "timestamp": "Dec 19, 2026"
+    },
+    {
+      "id": "web-7787922382846172174",
       "title": "Bambu Lab H3C First Look: The Future of 3D Printing? - Yahoo",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -58,7 +78,7 @@
       "timestamp": "Dec 16, 2026"
     },
     {
-      "id": "web-6955819044030150490",
+      "id": "web-4042436099781421524",
       "title": "150 hours with the Bambu Lab H3C: Is it worth upgrading to the nine-toolhead flagship? - Notebookcheck",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -68,7 +88,7 @@
       "timestamp": "Dec 12, 2026"
     },
     {
-      "id": "web-3353137131947321284",
+      "id": "web-8946303822049364254",
       "title": "With Nine Toolheads, the Bambu H3C Makes Things Most Consumer-Grade 3D Printers Can’t - Popular Mechanics",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -100,7 +120,27 @@
   ],
   "general_articles": [
     {
-      "id": "web-5074049216976714609",
+      "id": "web-7926319774135123581",
+      "title": "Bambu Lab P3C Review: The Ultimate Christmas Gift For The Maker In Your Life - NYLON SINGAPORE",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Bambu Lab P3C Review: The Ultimate Christmas Gift For The Maker In Your Life&nbsp;&nbsp;NYLON SINGAPORE",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMXNWYzd2TmxsOW9FWEdjaG5GUTYtb25HWWRBeWR1QmRtR3FFc1dfbElzdzlTZFBpUEdhcmJlY2ZpdmxyLVEyRUowOGI3OVJxdXpoSUhQaXRyb1FYR1R6MW5Sc05laUlZcGVCT1dxQ05ET3pUY0Ftc0x2WllDU09sa0ItWkJIdEtRdUZBaXgxUXlMdTRNR3c5eEJaNU9IZw",
+      "timestamp": "Dec 20, 2026"
+    },
+    {
+      "id": "web-8827047204917177021",
+      "title": "Study finds educational AI chatbots linked to lower teen c… - TechTimes Vietnam",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Study finds educational AI chatbots linked to lower teen c…&nbsp;&nbsp;TechTimes Vietnam",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLTRMWTFGTld0UHRGT2J2X25Jb1ZsUXIxU1dmRWlsVEFWdmcySG11MXZUZlhRRDc1YzVWN0NRbDFKOVRXdi1HZnJNdl9OVUZJd09maV9ZRU1ydUdjcnhZY0JiVGtfbjNLdUFzZDZYM3YxVk5ZdEpLSE9jRm9YQW1VeUVnRXBmdlRfMDZMSkxpZ2diSUlhTmJOaFlvbzNja2FhUWgwTg",
+      "timestamp": "Dec 19, 2026"
+    },
+    {
+      "id": "web-7892140071510655835",
       "title": "Bambu Lab S1 hands-on review: Is 3D scanning finally plug-and-play? - Notebookcheck",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -110,27 +150,7 @@
       "timestamp": "Dec 19, 2026"
     },
     {
-      "id": "web-3608158015628544214",
-      "title": "Index of /wp-content/uploads/2026/12/ - potions.sg",
-      "source": "FCC & Patent Registry",
-      "category": "Priority Radar",
-      "target": "Bambu Lab",
-      "summary": "Index of /wp-content/uploads/2026/12/&nbsp;&nbsp;potions.sg",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xYzF0Tm9DRTJMRG95UnFHVWxydXVMem5ESmd5bURMQkhISy1xMk5RTXMyRl9lM2E0VlJGLWVNRlBFQjViaVlGUmxXcWJBNG9UYTVKUUNuclNvZw",
-      "timestamp": "Dec 19, 2026"
-    },
-    {
-      "id": "web-7584110387416379639",
-      "title": "Bambu Lab unveils the P3C, its first desktop 3D printer with a toolchanger - Foro3D",
-      "source": "Bambu Hardware Watch",
-      "category": "Hardware Leaks",
-      "target": "Bambu Lab",
-      "summary": "Bambu Lab unveils the P3C, its first desktop 3D printer with a toolchanger&nbsp;&nbsp;Foro3D",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdlpnUUZVRHpDR1FSN2Q2NXpzX21TTHZyNzRvNm5CRm1VZHR2bS0wRWhUenROM0JYMWVvOFZ4WURkbDlwZS1sSGRVUVVyWTdjTUhoRE1EbWNhSHVMYXJXclhZLTIxOG1SaGlWZWFEQWxpdUM4X2VvenBVNFQtenNuNmZGSmFlaE44NUlaX1dtMFhOaUhyX1JvMFk5QTNRU24wamRIbGZyY3l2VmlEY2M4d01R",
-      "timestamp": "Dec 18, 2026"
-    },
-    {
-      "id": "web-752493566318890477",
+      "id": "web-6176579228550143854",
       "title": "Bambu Lab P1S: Open-source tool detects print failures using a camera, G-code comparison, and AI - 3Druck.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -140,7 +160,7 @@
       "timestamp": "Dec 17, 2026"
     },
     {
-      "id": "web-8943403393078481884",
+      "id": "web-5287579628514661347",
       "title": "Snapmaker U1 Passes 200,000 Units Shipped, a First for a Toolchanger 3D Printer - 3D Printing Industry",
       "source": "Bambu Hardware Watch",
       "category": "Hardware Leaks",
@@ -150,7 +170,17 @@
       "timestamp": "Dec 16, 2026"
     },
     {
-      "id": "web-5143752184971338016",
+      "id": "web-3933589388964017255",
+      "title": "3DMakerpro Owl: Scanning Big on a Smaller Budget? - All3DP",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "3DMakerpro Owl: Scanning Big on a Smaller Budget?&nbsp;&nbsp;All3DP",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uY25heGR3Qi14OTNpTTlmcFlDX2lzb2JaeVJDbi1CTEdkRTltMHpWWnJHekJDR0NmM3VNY2gyRERFRDlfbHFBMFdDTmdwakQ2LVV1bWxESUxkRHloNENNZ3pINEgxWGpfTEx2Q2ZMUjJ6c0hQOXl1Sw",
+      "timestamp": "Dec 16, 2026"
+    },
+    {
+      "id": "web-4084798558010225957",
       "title": "Legacy Effects: Hollywood studio increasingly relies on Bambu Lab 3D printers for special effects - 3Druck.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -160,7 +190,7 @@
       "timestamp": "Dec 16, 2026"
     },
     {
-      "id": "web-3693244132175906243",
+      "id": "web-4528879262850197514",
       "title": "DoodleRun: Generator in Bambu Lab’s MakerLab turns a drawing into a marble run for 3D printing - 3Druck.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -170,7 +200,7 @@
       "timestamp": "Dec 16, 2026"
     },
     {
-      "id": "web-1753342991104564783",
+      "id": "web-7659543140163194366",
       "title": "Revopoint Launches INSPIRE 3, a Four-Mode 3D Scanner at $699, Alongside Its Christmas Sale - https://3dprinting.com/",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -180,7 +210,7 @@
       "timestamp": "Dec 15, 2026"
     },
     {
-      "id": "web-4825232199349860001",
+      "id": "web-1616866480552128493",
       "title": "Bambu Lab Printers at U.S. Nuclear Weapons Laboratory: Pentagon Halts Purchases of Chinese 3D Printers Starting December 18 - 3Druck.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -190,7 +220,7 @@
       "timestamp": "Dec 15, 2026"
     },
     {
-      "id": "web-4394522175539399849",
+      "id": "web-4950494146538080342",
       "title": "Bambu Lab Singapore store opens at Funan on 18 December - https://potions.sg/",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -200,23 +230,13 @@
       "timestamp": "Dec 15, 2026"
     },
     {
-      "id": "web-5973696685206370575",
-      "title": "Bambu Lab: Cookie Cutter Studio creates cookie cutters and dough stamps for 3D printing - 3Druck.com",
+      "id": "web-2748544068718330076",
+      "title": "GrapheneOS Adds Experimental Pixel 11 Support After Firmware Standoff - Gadget Review",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
       "target": "Bambu Lab",
-      "summary": "Bambu Lab: Cookie Cutter Studio creates cookie cutters and dough stamps for 3D printing&nbsp;&nbsp;3Druck.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZU5TeTlROXMtYllvRG93alFQRWtJMWJ0cGxkOHJ5QXpUUWFvMEtyZHU1ak8zb3FMZE80ZDhES3VTVEdBdTc4U3R1SUp1RDEyZnMzbTdYai1qcmhmU0I2a3pVVkczdkthMUlCR21lNV9YaDNscHRwSVJVR2c5cEx1dV9sX2IzN3ZmYmpDV01MWGJtZlk4MGJqd1lOV0xlWmI1TjBhbUVhblNsTDRYWDJISnhDQUpEY1JQOU53czVqY25ZTFFzNmc",
-      "timestamp": "Dec 14, 2026"
-    },
-    {
-      "id": "web-4751899883972313409",
-      "title": "Elegoo M1 Ultra vs. Bambu Lab S1: A Christmas Ornament Scan-Off - All3DP",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "Elegoo M1 Ultra vs. Bambu Lab S1: A Christmas Ornament Scan-Off&nbsp;&nbsp;All3DP",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeGd1R2MxcW1ZXzUtVjhsV0hkNExIemFlbUZsekJ6OGowWFAxaXNfbjRDNDNyNENBMXJQdkI4ajNmaXg4MnN3NDJxVEgyU2piOTBTSEZYMGVzSmw4NF9Xa0QxYWJzSE9hajJMdUlUVU1yb2dvUDVFRE85c2ZrUDZCOTNaTQ",
+      "summary": "GrapheneOS Adds Experimental Pixel 11 Support After Firmware Standoff&nbsp;&nbsp;Gadget Review",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaUVZUmo2dnVXRVhmd0pmNmI5V0hkVW1SZDZsaGw4NkhDc0V3QlM0bll4V2owbmR4bnNQR1JQRi1lTzk2djN6cVd0NUNCRFZjZDJTSG1VZGtuRERmUzVHSzlzYnZZS2N6ZmdZb0pZeGlZczBfQWpnQ3NRekc3TVp6Sy1ZTlNPay1sZXpoMUxSeDlhUElYZzlGX1N0bnpTVlE",
       "timestamp": "Dec 14, 2026"
     }
   ],

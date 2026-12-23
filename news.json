@@ -1,26 +1,26 @@
 {
-  "scan_iso": "2026-12-22T17:35:56.513281+00:00",
-  "last_updated": "December 22, 2026 at 05:35 PM UTC",
+  "scan_iso": "2026-12-23T17:25:07.304453+00:00",
+  "last_updated": "December 23, 2026 at 05:25 PM UTC",
   "live_daily_prints": [
     {
-      "name": "Trending Model Showcase #1",
-      "img": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&auto=format&fit=crop&q=80",
-      "url": "https://thangs.com/browse/trending"
+      "name": "Schniffles",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/947e5462-61e7-4254-a02c-e147ba2aa491/20261221_153014421_iOS%201.jpg",
+      "url": "https://thangs.com/m/1685214"
     },
     {
-      "name": "Trending Model Showcase #2",
-      "img": "https://images.unsplash.com/photo-1615992174118-9b8e9be025e7?w=800&auto=format&fit=crop&q=80",
-      "url": "https://thangs.com/browse/trending"
+      "name": "Cute Flexi Starfish (Toy, Keychain, Magnet) + Pirate version",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/1198a5e9-0663-4be5-bd59-2a2bfdab7721/Starfish_thangs.png",
+      "url": "https://thangs.com/m/1553837"
     },
     {
-      "name": "Trending Model Showcase #3",
-      "img": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&auto=format&fit=crop&q=80",
-      "url": "https://thangs.com/browse/trending"
+      "name": "The Rail Tripod V2",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/e0312d62-9008-4d85-b06d-f1d7637f7710/9.jpg",
+      "url": "https://thangs.com/m/1500067"
     },
     {
-      "name": "Trending Model Showcase #4",
-      "img": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&auto=format&fit=crop&q=80",
-      "url": "https://thangs.com/browse/trending"
+      "name": "Poke Friends Backpack Buddies | Fidget Clicker Keychains",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/e3fbef8a-af50-4963-9bc3-75ab35ab78ff/IMG20261221114022%20copy.jpg",
+      "url": "https://thangs.com/m/1685068"
     }
   ],
   "youtube_videos": [
@@ -48,7 +48,7 @@
   ],
   "priority_articles": [
     {
-      "id": "web-5773576504338978825",
+      "id": "web-438154318563622931",
       "title": "Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000 - Tom's Hardware",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -58,7 +58,7 @@
       "timestamp": "Dec 20, 2026"
     },
     {
-      "id": "web-308004139337166000",
+      "id": "web-5742303674191499908",
       "title": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers - PCMag",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -68,7 +68,7 @@
       "timestamp": "Dec 19, 2026"
     },
     {
-      "id": "web-5784766989563958557",
+      "id": "web-433257519803162890",
       "title": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers - PCMag Middle East",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -78,7 +78,7 @@
       "timestamp": "Dec 19, 2026"
     },
     {
-      "id": "web-803890901962254167",
+      "id": "web-5855884322147977851",
       "title": "Bambu Lab H3C First Look: The Future of 3D Printing? - Yahoo",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -88,7 +88,7 @@
       "timestamp": "Dec 16, 2026"
     },
     {
-      "id": "web-8231126938946705086",
+      "id": "web-4802697557117463028",
       "title": "150 hours with the Bambu Lab H3C: Is it worth upgrading to the nine-toolhead flagship? - Notebookcheck",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -98,7 +98,7 @@
       "timestamp": "Dec 12, 2026"
     },
     {
-      "id": "web-1308976068026397522",
+      "id": "web-875963356419609801",
       "title": "With Nine Toolheads, the Bambu H3C Makes Things Most Consumer-Grade 3D Printers Can’t - Popular Mechanics",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -130,37 +130,87 @@
   ],
   "general_articles": [
     {
-      "id": "web-6190156133378447601",
-      "title": "Dadprinted Turns a Child’s Drawing Into a 3D Printed Tree Monster - https://3dprinting.com/",
+      "id": "web-4382933457525027036",
+      "title": "Snapmaker U1 Review: Versatile, High-Quality, And Inexpensive - BGR",
+      "source": "Bambu Hardware Watch",
+      "category": "Hardware Leaks",
+      "target": "Bambu Lab",
+      "summary": "Snapmaker U1 Review: Versatile, High-Quality, And Inexpensive&nbsp;&nbsp;BGR",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zRFV0NkhiZ0wyNWx2UHUwSllUZFIzNGd2MXBSUDdwNHRGYWRZMmRSRmktOXVRT2Y4cEI5NWdiMzlDbElaRW1BMjd2ZDZ2SXFtdkxNbFlsRmI0eFNO",
+      "timestamp": "Dec 23, 2026"
+    },
+    {
+      "id": "web-8914116050338185439",
+      "title": "Reviews for Bambu Lab Filament PLA CF jeans blue 1kg (PLA-CF, 1350 g, 1.75 mm) - Digitec",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
       "target": "Bambu Lab",
-      "summary": "Dadprinted Turns a Child’s Drawing Into a 3D Printed Tree Monster&nbsp;&nbsp;https://3dprinting.com/",
+      "summary": "Reviews for Bambu Lab Filament PLA CF jeans blue 1kg (PLA-CF, 1350 g, 1.75 mm)&nbsp;&nbsp;Digitec",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNclRsTTJDUEJnbm5FanR0b011MVdxN0VoTHpBcmdGNEgyRld2eFhDUmtZRDRBOGxYcDhobzU2d0NyZ3JLT1JQTEJGcGhRWV9MTHUtakZHbHJ3N2FXRWJyYm9Hd21QQW13UmVjeVJrSEdRWHJhUEh0OUR4c1E5bmJDN0w5MGVmRVF1UUlLdzhHMDk4Q2Q0Vk5aX2VUMDVaVkpXMkdCYjVpaU8xX2N2OHo0Mk1BZ2FXLWNneVpkTW9GSk5uVldUbHZ5UElQbTRKNEQ5",
+      "timestamp": "Dec 23, 2026"
+    },
+    {
+      "id": "web-4698345947142332985",
+      "title": "The Bambu Lab P3C made multicolor 3D printing something I don't think twice about - How-To Geek",
+      "source": "FCC & Patent Registry",
+      "category": "Priority Radar",
+      "target": "Bambu Lab",
+      "summary": "The Bambu Lab P3C made multicolor 3D printing something I don't think twice about&nbsp;&nbsp;How-To Geek",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbFFuVDJOUk02eVhoTTlvSmd5OXBCX2k4XzVqMUt5a0xnSUVqMFdndjVVWkc5V2Qzal90TEdLNEJNMm5sOElidDRSQ2lPMm9qMDdXUTJVQldmWXp6ZjZVcWg1ZFpZM1BGQzdXUENnWFlzTEJacGlBSDVxdVBqUUdNdHZubFRaRS11SFJIZEdjeTV5SkMwR0lYQ3kwWEVwOUpzWWx4Uk1ObE5sdzQ",
+      "timestamp": "Dec 23, 2026"
+    },
+    {
+      "id": "web-4220749433537275279",
+      "title": "Texas A&M 3D-Printed Nitinol Part Moves in Stages Without Seams - https://3dprinting.com/",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Texas A&amp;M 3D-Printed Nitinol Part Moves in Stages Without Seams&nbsp;&nbsp;https://3dprinting.com/",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPek1GdEpWNlRZOU1YR0RTMXM0WDVub1hnR1VfTWVPVXZFeEZsVmt2Rktsa08tcGhMOGxWXzVYRXhBZ0lSMEJMWWNIVEt0S05WdVdFYml2eHUtRm95dVd0cWRpWWlsNFZvV2JRZkVPOHVGRTFxSGg5VFNYeTN1WFNpTGRMdjJERXhpTnNObGMtWUx3SDFtNGc",
+      "timestamp": "Dec 22, 2026"
+    },
+    {
+      "id": "web-3325631825167126851",
+      "title": "Aura AQ: 3D-printed air quality monitor raises $94,000 through crowdfunding - 3Druck.com",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Aura AQ: 3D-printed air quality monitor raises $94,000 through crowdfunding&nbsp;&nbsp;3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUx1RXFYZUxvdVBhbEcxdmozVW9TMWM2blVhYUpheWwzYjZMUmo0QTJmUEptTWxkLVpEV1JySlY0VEdqc1VjYXAyU1lxblJ6Nm0zLVhVV1N1cTV6bko0MElDYXBaSDV0MWZ0RGE3MWw3dnBNYjEtWXRodnJGZzBhSzNHd0FlTnNJS0gycmlwNnA4dnYzbHBHLUFjdktIVHhlT3hJMDkxTmZUTV90b1U4LUZQRC1YM2Fn",
+      "timestamp": "Dec 22, 2026"
+    },
+    {
+      "id": "web-7912374216957366289",
+      "title": "Dadprinted Turns His Son’s Drawing Into a 3D Printed Tree Monster - https://3dprinting.com/",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Dadprinted Turns His Son’s Drawing Into a 3D Printed Tree Monster&nbsp;&nbsp;https://3dprinting.com/",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb1BkQ0RKQ3V0RDhZbWJGVkZ1VGhoU0Nhb3cwZnRRaFJjYzQ1U2Q4enl5eW9XWHYwVHBXdGtsM3BBMVBqUks2T1A1UHE1WEpEOF9qd001cnhBLVRabmhhbGFKclJGQmhzT2NBZkNlV2I4UEVQcE1adVh5ZGpvSXZUa0paWlNQUzZ1QWFCcUtnU3h1XzVXdGJnbQ",
       "timestamp": "Dec 22, 2026"
     },
     {
-      "id": "web-7677341544385943051",
-      "title": "Bambu Lab opens first authorized premium store in PH at SM North EDSA - www.speed.ph",
+      "id": "web-4991161028014405332",
+      "title": "Bambu Lab opens first authorized premium store in PH at SM North EDSA - Speed",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
       "target": "Bambu Lab",
-      "summary": "Bambu Lab opens first authorized premium store in PH at SM North EDSA&nbsp;&nbsp;www.speed.ph",
+      "summary": "Bambu Lab opens first authorized premium store in PH at SM North EDSA&nbsp;&nbsp;Speed",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBITVkyeXdjaE8tcDNXeWJ2TVlyUUtJWi12QlVCOEZtcklvM2dPQ2VzOThUcGNrcnpXc3hwWmRndXRpbXpoaDc4WEZFQ1ViOS1tNVJLYmYxY3piaU9mUFkwd0dONi0tZ0ZPVXZ1SS1FZkJxQldjQUNBYTJqd0N1alU",
       "timestamp": "Dec 22, 2026"
     },
     {
-      "id": "web-4019699529794379527",
-      "title": "Bambu Lab opens its first authorised store in Singapore at Funan - HardwareZone Singapore",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
+      "id": "web-7176796488715735755",
+      "title": "The Maker’s Toolbox: Bambu Lab P3C 3D Printer Review - Hackster.io",
+      "source": "FCC & Patent Registry",
+      "category": "Priority Radar",
       "target": "Bambu Lab",
-      "summary": "Bambu Lab opens its first authorised store in Singapore at Funan&nbsp;&nbsp;HardwareZone Singapore",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkhTWF9GUXpWUk5WMXN5eW1mY3Z0d0p5b2JXTlhXSkVIdVNnZnlyeUI4cHViV2xDSnY1YXlrM0RrcHRrQnZrTXpOc2NIU0NrbkRlTHBrUmVqX1Y5SEFFTEtQaFVoRjRwTTZleDJpRzloSFdlemV6ekx0ejNOSXVWMm9QM2x2aV9PV0tlYWZaTQ",
+      "summary": "The Maker’s Toolbox: Bambu Lab P3C 3D Printer Review&nbsp;&nbsp;Hackster.io",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXhYMVI4WXNVdDNpUnFzWk5iRVRJeF9VQmc1em5mMnc5Vjk3MDhnYkxVNHZfV2Z6SlNrMWtFX2VSWHBGc1laNndFeU5ROXRfeEVtTEFtMzRFOWRBb2cyb2dfMWtkTHZhR1FHS3lLVG82MUU2R2EtMFNxNWdoUlVfNWx4ZHp3V3RUa2VISUNNTURQWF80TWdSNg",
       "timestamp": "Dec 22, 2026"
     },
     {
-      "id": "web-8150046909351301125",
+      "id": "web-8258419863667428340",
       "title": "Bambu Lab opens first authorized premium store in the Philippines at SM North EDSA - Manila Bulletin",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -170,7 +220,17 @@
       "timestamp": "Dec 22, 2026"
     },
     {
-      "id": "web-7822810596019263469",
+      "id": "web-6524853198932780174",
+      "title": "Bambu Lab opens its first authorised store in Singapore at Funan - HardwareZone Singapore",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Bambu Lab opens its first authorised store in Singapore at Funan&nbsp;&nbsp;HardwareZone Singapore",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkhTWF9GUXpWUk5WMXN5eW1mY3Z0d0p5b2JXTlhXSkVIdVNnZnlyeUI4cHViV2xDSnY1YXlrM0RrcHRrQnZrTXpOc2NIU0NrbkRlTHBrUmVqX1Y5SEFFTEtQaFVoRjRwTTZleDJpRzloSFdlemV6ekx0ejNOSXVWMm9QM2x2aV9PV0tlYWZaTQ",
+      "timestamp": "Dec 22, 2026"
+    },
+    {
+      "id": "web-141803028539374359",
       "title": "Bambu Lab expands PH presence with 3D printing store at SM North Edsa - Newsbytes.PH",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -180,7 +240,7 @@
       "timestamp": "Dec 22, 2026"
     },
     {
-      "id": "web-3406956059791851861",
+      "id": "web-1096272767631938704",
       "title": "Bambu Lab opens its first authorized store in PH - TV5 Kapatid Network",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -188,66 +248,6 @@
       "summary": "Bambu Lab opens its first authorized store in PH&nbsp;&nbsp;TV5 Kapatid Network",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTBVVXhjXy00TE9GeTNhQ1ZSQlc2R0pNZ0VJbTIzcGFGME41QXVqSnpBcUlrQ0J1U19ZeFdDUFBpbzJlNmxvaVVRSW1zVXEteG5aNXdaSklFejQ1U0tvU1htTkVZcmZMLTFRSmphV1ppV2dpd19uUTkxYzFkR1RJeXRpXzFTVEw1YnB6ZFJnOA",
       "timestamp": "Dec 22, 2026"
-    },
-    {
-      "id": "web-9010100467140458842",
-      "title": "Anthropic updates Sonnet and Opus models with 3D build cap… - TechTimes Vietnam",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "Anthropic updates Sonnet and Opus models with 3D build cap…&nbsp;&nbsp;TechTimes Vietnam",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMjduTTNEeWE3MHJDU3NuT2Q0bGZpWEJDNFMyczVTTUlXdk0wbUw0eVVmVFlKdmYxSkRERkRhMVBzS1BVM3ptRWdiU2FYLW9fVnBFUXdEU0VxWVFfSWdDMTAyUU14TE9zZ3dncDIxSVpWLWpEOThzTFZ3dUZfb2Q1ejZJdTFlUDl5ODZkeExJOG9vSUs0UDZGWGZWRFp1dXc2M1cyYTNNamJXMmo5Q0E",
-      "timestamp": "Dec 21, 2026"
-    },
-    {
-      "id": "web-9058810751473202517",
-      "title": "The Maker’s Toolbox: Bambu Lab P3C 3D Printer Review - Hackster.io",
-      "source": "FCC & Patent Registry",
-      "category": "Priority Radar",
-      "target": "Bambu Lab",
-      "summary": "The Maker’s Toolbox: Bambu Lab P3C 3D Printer Review&nbsp;&nbsp;Hackster.io",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXhYMVI4WXNVdDNpUnFzWk5iRVRJeF9VQmc1em5mMnc5Vjk3MDhnYkxVNHZfV2Z6SlNrMWtFX2VSWHBGc1laNndFeU5ROXRfeEVtTEFtMzRFOWRBb2cyb2dfMWtkTHZhR1FHS3lLVG82MUU2R2EtMFNxNWdoUlVfNWx4ZHp3V3RUa2VISUNNTURQWF80TWdSNg",
-      "timestamp": "Dec 21, 2026"
-    },
-    {
-      "id": "web-4442535905163425870",
-      "title": "This Free App Turns the Snapmaker U1 Into an Automatic 3D Scanner - All3DP",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "This Free App Turns the Snapmaker U1 Into an Automatic 3D Scanner&nbsp;&nbsp;All3DP",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOFlMTjNrWkVsUGxMRnY2ZGVaVkdRbGk0LVduSjhRSVNRRnoyODdRWlFYR3BKUi1ERFFQZ1Z2QTRfX2NOZ1VyWTh2VnladGQ0Y3RoVWtaWVNneUZlLUtxYmdoTzFYS205VmdXMU8tRFpndExKZzZiVGExdTlwMVgyRDVtTnJmUzRCMm14dUVTaVY",
-      "timestamp": "Dec 21, 2026"
-    },
-    {
-      "id": "web-3850916537103306434",
-      "title": "Bambu Lab opens first Authorized Premium Store in the Philippines at SM North EDSA - Pinoy Metro Geek",
-      "source": "FCC & Patent Registry",
-      "category": "Priority Radar",
-      "target": "Bambu Lab",
-      "summary": "Bambu Lab opens first Authorized Premium Store in the Philippines at SM North EDSA&nbsp;&nbsp;Pinoy Metro Geek",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5adWlqRDRmbWhDdlRqcWg3ckF5YkhGVXd3YTdGeWpZUTVEUzhaNmdIU0dzbWhQc2l2ZEcyX3NGc0JOaDZ2M0thREg2UTcxLWtvV1R4UXB4dHF6WVRWZmdTU1pYc09oZ29XMHROWHk5alBkUHd2RGJaa1hzUmZGQQ",
-      "timestamp": "Dec 21, 2026"
-    },
-    {
-      "id": "web-3815310491135510918",
-      "title": "Bambu Lab P3C Review: The Ultimate Christmas Gift For The Maker In Your Life - NYLON SINGAPORE",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "Bambu Lab P3C Review: The Ultimate Christmas Gift For The Maker In Your Life&nbsp;&nbsp;NYLON SINGAPORE",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMXNWYzd2TmxsOW9FWEdjaG5GUTYtb25HWWRBeWR1QmRtR3FFc1dfbElzdzlTZFBpUEdhcmJlY2ZpdmxyLVEyRUowOGI3OVJxdXpoSUhQaXRyb1FYR1R6MW5Sc05laUlZcGVCT1dxQ05ET3pUY0Ftc0x2WllDU09sa0ItWkJIdEtRdUZBaXgxUXlMdTRNR3c5eEJaNU9IZw",
-      "timestamp": "Dec 20, 2026"
-    },
-    {
-      "id": "web-4557024404111673884",
-      "title": "Bambu Lab launches $1,699 S1 3D scanner with guided workflow - TechTimes Vietnam",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "Bambu Lab launches $1,699 S1 3D scanner with guided workflow&nbsp;&nbsp;TechTimes Vietnam",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUWRtdFlEb1gzOEplYlpXMTJkWDZESnVuVzZRWmloT1I3UHNnMzBkaGN1UGdJQlJJbV9seTl2V3NrX2w5SUFyNUl3UVo4WWVIbk1FTkZRbFRxS1M0cU45ZlFVQWRabS0tbGYzVld0UkdWTkVOSjFwbTVIQkp5THh1T19KbmRremtOSzNMODJ0V2VYQkxNbFhxMUJZbUFBSDEycHc",
-      "timestamp": "Dec 19, 2026"
     }
   ],
   "reddit_articles": []

@@ -1,16 +1,16 @@
 {
-  "scan_iso": "2026-12-23T17:25:07.304453+00:00",
-  "last_updated": "December 23, 2026 at 05:25 PM UTC",
+  "scan_iso": "2026-12-24T17:19:22.539754+00:00",
+  "last_updated": "December 24, 2026 at 05:19 PM UTC",
   "live_daily_prints": [
     {
-      "name": "Schniffles",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/947e5462-61e7-4254-a02c-e147ba2aa491/20261221_153014421_iOS%201.jpg",
-      "url": "https://thangs.com/m/1685214"
+      "name": "Designers: How to set up discounts!",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/4dc7740f-9163-4a7c-a46c-b52cca15f642/How%20to%20Set%20Up%20Discounts%20-%20final-Cover.jpg",
+      "url": "https://thangs.com/m/1588124"
     },
     {
-      "name": "Cute Flexi Starfish (Toy, Keychain, Magnet) + Pirate version",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/1198a5e9-0663-4be5-bd59-2a2bfdab7721/Starfish_thangs.png",
-      "url": "https://thangs.com/m/1553837"
+      "name": "Crystal Wand - Clicker",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/bec05a08-e6f1-42ed-bca9-2e646a1f9579/cw4.png",
+      "url": "https://thangs.com/m/1675795"
     },
     {
       "name": "The Rail Tripod V2",
@@ -18,9 +18,9 @@
       "url": "https://thangs.com/m/1500067"
     },
     {
-      "name": "Poke Friends Backpack Buddies | Fidget Clicker Keychains",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/e3fbef8a-af50-4963-9bc3-75ab35ab78ff/IMG20261221114022%20copy.jpg",
-      "url": "https://thangs.com/m/1685068"
+      "name": "Gnome Tree Ornament | Winter Series",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/e61e4c7f-ac41-4622-a227-299379ae1bc1/3306d97d-7cc8-436f-a54e-43db4ea04e40.jpg",
+      "url": "https://thangs.com/m/1686275"
     }
   ],
   "youtube_videos": [
@@ -48,7 +48,7 @@
   ],
   "priority_articles": [
     {
-      "id": "web-438154318563622931",
+      "id": "web-4901750739554619405",
       "title": "Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000 - Tom's Hardware",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -58,7 +58,7 @@
       "timestamp": "Dec 20, 2026"
     },
     {
-      "id": "web-5742303674191499908",
+      "id": "web-2641356394090443582",
       "title": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers - PCMag",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -68,17 +68,7 @@
       "timestamp": "Dec 19, 2026"
     },
     {
-      "id": "web-433257519803162890",
-      "title": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers - PCMag Middle East",
-      "source": "FCC & Patent Registry",
-      "category": "Priority Radar",
-      "target": "H3C",
-      "summary": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers&nbsp;&nbsp;PCMag Middle East",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcjJSZ2NOUmt1c1E5Z2MzVGF1cmNiTWpSSXlnX3Q5MTk0MHUycVV5c1FDOTlzTDZESWRyM1ZnWHA2S2lfVkFuZmJwZjdwZEZ6S0RvVk1JS0h2WWtBR01uZXZzdS1NZzFTdEVCTGJ5RkYxRmYtbV9PbWs0Mnd5ZG5lSGNVZWJsYVM0R3hWTWhZWDhPVnl1am9qMS1IOHY3V2FEZFJPemNiQTV4YU4yMUFRcGl3",
-      "timestamp": "Dec 19, 2026"
-    },
-    {
-      "id": "web-5855884322147977851",
+      "id": "web-1647811132599467833",
       "title": "Bambu Lab H3C First Look: The Future of 3D Printing? - Yahoo",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -88,7 +78,7 @@
       "timestamp": "Dec 16, 2026"
     },
     {
-      "id": "web-4802697557117463028",
+      "id": "web-670391369879785020",
       "title": "150 hours with the Bambu Lab H3C: Is it worth upgrading to the nine-toolhead flagship? - Notebookcheck",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -96,16 +86,6 @@
       "summary": "150 hours with the Bambu Lab H3C: Is it worth upgrading to the nine-toolhead flagship?&nbsp;&nbsp;Notebookcheck",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUk5JZ3I5SWdxUGRaZDZxbkEyaWhHSXlBOVVjV2FoMnllUFM2dllIaExSQ0NXNmg0UmV3RExhQjltX2ZqUFFYY0xkbkhtdHpna3F6TXdZZzBzVFhuZGpzcWotbG5mOUlzLU9sMlk0NGdpRTFmYWdXX3JaWVp2UXZpckwteWJ6NzZyaWV2T0kyTHZDMy1waG5HYnNvZEJjaFdxNE9UaUh2UW9pQ2lTc1hudmVnU2h1S3ZVcGRhMU1oZEhXUW1tVWc3Ng",
       "timestamp": "Dec 12, 2026"
-    },
-    {
-      "id": "web-875963356419609801",
-      "title": "With Nine Toolheads, the Bambu H3C Makes Things Most Consumer-Grade 3D Printers Can’t - Popular Mechanics",
-      "source": "FCC & Patent Registry",
-      "category": "Priority Radar",
-      "target": "H3C",
-      "summary": "With Nine Toolheads, the Bambu H3C Makes Things Most Consumer-Grade 3D Printers Can’t&nbsp;&nbsp;Popular Mechanics",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObFZnWGgzbW9Wb0ZXeWxpNnpUb3BzbnhzdXZEdEVHQ2cyXzV4NzBXbWNKSi00eXYyY1F4b1g5S1liank1MW5Wc25tUHZsSlJUeWlsQnlnTGJzZWRtQ2RqRE9leHVydlY1elhxSVQwNDlVa09BQ1Y3NlBEck5FS0NDNk1hM1lhTlUyTXlmM3F5Ymo",
-      "timestamp": "Dec 10, 2026"
     },
     {
       "id": "fcc-pf008p",
@@ -130,7 +110,27 @@
   ],
   "general_articles": [
     {
-      "id": "web-4382933457525027036",
+      "id": "web-8566225167463788613",
+      "title": "Christmas Travelers Warned About Hertz AI Scanners After Driver Gets Hit With Disputed $400 Charge - Gadget Review",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Christmas Travelers Warned About Hertz AI Scanners After Driver Gets Hit With Disputed $400 Charge&nbsp;&nbsp;Gadget Review",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeHM5NDEtYWcxZEY1aUlZZXJ2ZGhrUXVvS0o3UFdzaUdwUHdnczFCeWJNdFlQNTdRdlNQU3VVUlV4MlQ5MGR0VWdfTVF1YXBjSWNqTVFaNzVnVGVzYVNiWncyaW1xOW9oUUN5cVBSM0hIeFAtN2h1YzI4VW5LYm02UzBzYkVLYVBnSDZEOTNqWDV0dHg0YVFFdlpRUEMtYTBLRkxQQW5nc3VPS29KUUktX2pVeHpVTTh0dFMxeUNsRXZfSVc2",
+      "timestamp": "Dec 24, 2026"
+    },
+    {
+      "id": "web-2693632169535424412",
+      "title": "Six Rotating Nozzles, No Toolchanger: New Industrial FDM Challenges Stratasys’ Multi-Resolution Printing - All3DP",
+      "source": "Bambu Hardware Watch",
+      "category": "Hardware Leaks",
+      "target": "Bambu Lab",
+      "summary": "Six Rotating Nozzles, No Toolchanger: New Industrial FDM Challenges Stratasys’ Multi-Resolution Printing&nbsp;&nbsp;All3DP",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWVVlaEp6cW9fUjR4Q1pIOWJ6Mk8yd0xweFEzUl8zaElYakdBMHh0ZmV2ZGs5ZDUyLXoyZmdGTTZlMDVXM0lUQ09fZHdxdkdVZUk2cnA1Q0xYaEQwRkkwbkNVdXRZcU84OS1EQ044NS1qaWE1aExaWWhxTzBMc19ubEh2dnlaTnoyallVbWNmem5HT3E0RTd5M1dEamc2Z3QyVVZTUUtCdzc4TDZGeDYwZ0M2RHlnNFJmWTNDbHpHVkc",
+      "timestamp": "Dec 24, 2026"
+    },
+    {
+      "id": "web-3327080101791505035",
       "title": "Snapmaker U1 Review: Versatile, High-Quality, And Inexpensive - BGR",
       "source": "Bambu Hardware Watch",
       "category": "Hardware Leaks",
@@ -140,7 +140,7 @@
       "timestamp": "Dec 23, 2026"
     },
     {
-      "id": "web-8914116050338185439",
+      "id": "web-5177634659210144513",
       "title": "Reviews for Bambu Lab Filament PLA CF jeans blue 1kg (PLA-CF, 1350 g, 1.75 mm) - Digitec",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -150,7 +150,7 @@
       "timestamp": "Dec 23, 2026"
     },
     {
-      "id": "web-4698345947142332985",
+      "id": "web-9077183178772000061",
       "title": "The Bambu Lab P3C made multicolor 3D printing something I don't think twice about - How-To Geek",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -160,7 +160,7 @@
       "timestamp": "Dec 23, 2026"
     },
     {
-      "id": "web-4220749433537275279",
+      "id": "web-1674585349682169850",
       "title": "Texas A&M 3D-Printed Nitinol Part Moves in Stages Without Seams - https://3dprinting.com/",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -170,7 +170,7 @@
       "timestamp": "Dec 22, 2026"
     },
     {
-      "id": "web-3325631825167126851",
+      "id": "web-7731060794116625091",
       "title": "Aura AQ: 3D-printed air quality monitor raises $94,000 through crowdfunding - 3Druck.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -180,7 +180,7 @@
       "timestamp": "Dec 22, 2026"
     },
     {
-      "id": "web-7912374216957366289",
+      "id": "web-7108734755347447430",
       "title": "Dadprinted Turns His Son’s Drawing Into a 3D Printed Tree Monster - https://3dprinting.com/",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -190,7 +190,7 @@
       "timestamp": "Dec 22, 2026"
     },
     {
-      "id": "web-4991161028014405332",
+      "id": "web-7474001501514561140",
       "title": "Bambu Lab opens first authorized premium store in PH at SM North EDSA - Speed",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -200,17 +200,7 @@
       "timestamp": "Dec 22, 2026"
     },
     {
-      "id": "web-7176796488715735755",
-      "title": "The Maker’s Toolbox: Bambu Lab P3C 3D Printer Review - Hackster.io",
-      "source": "FCC & Patent Registry",
-      "category": "Priority Radar",
-      "target": "Bambu Lab",
-      "summary": "The Maker’s Toolbox: Bambu Lab P3C 3D Printer Review&nbsp;&nbsp;Hackster.io",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXhYMVI4WXNVdDNpUnFzWk5iRVRJeF9VQmc1em5mMnc5Vjk3MDhnYkxVNHZfV2Z6SlNrMWtFX2VSWHBGc1laNndFeU5ROXRfeEVtTEFtMzRFOWRBb2cyb2dfMWtkTHZhR1FHS3lLVG82MUU2R2EtMFNxNWdoUlVfNWx4ZHp3V3RUa2VISUNNTURQWF80TWdSNg",
-      "timestamp": "Dec 22, 2026"
-    },
-    {
-      "id": "web-8258419863667428340",
+      "id": "web-6898637242121483005",
       "title": "Bambu Lab opens first authorized premium store in the Philippines at SM North EDSA - Manila Bulletin",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -220,7 +210,7 @@
       "timestamp": "Dec 22, 2026"
     },
     {
-      "id": "web-6524853198932780174",
+      "id": "web-308288527776392930",
       "title": "Bambu Lab opens its first authorised store in Singapore at Funan - HardwareZone Singapore",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -230,23 +220,13 @@
       "timestamp": "Dec 22, 2026"
     },
     {
-      "id": "web-141803028539374359",
+      "id": "web-2937747309441380076",
       "title": "Bambu Lab expands PH presence with 3D printing store at SM North Edsa - Newsbytes.PH",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
       "target": "Bambu Lab",
       "summary": "Bambu Lab expands PH presence with 3D printing store at SM North Edsa&nbsp;&nbsp;Newsbytes.PH",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYU5Jdl9fMFVxRVg1TDJCejFKM3lCQk54R0dmUmo5dFl5MGo4dWttQ0FCc3Bta2tQd2Ewd1NGZlVCeXM1bTBwM2V5VnJXUUtFNFFsazJHY1BwUExsX2pMTmRpWEN1RUNvSmd1bEkwdzlpTUtLTjFJZTdrX0VPQnBJNE9vaUtlb1BjdDNVSFNVa2ZtNXJESGNoOTJXcWRkYmhNVnd0dQ",
-      "timestamp": "Dec 22, 2026"
-    },
-    {
-      "id": "web-1096272767631938704",
-      "title": "Bambu Lab opens its first authorized store in PH - TV5 Kapatid Network",
-      "source": "FCC & Patent Registry",
-      "category": "Priority Radar",
-      "target": "Bambu Lab",
-      "summary": "Bambu Lab opens its first authorized store in PH&nbsp;&nbsp;TV5 Kapatid Network",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTBVVXhjXy00TE9GeTNhQ1ZSQlc2R0pNZ0VJbTIzcGFGME41QXVqSnpBcUlrQ0J1U19ZeFdDUFBpbzJlNmxvaVVRSW1zVXEteG5aNXdaSklFejQ1U0tvU1htTkVZcmZMLTFRSmphV1ppV2dpd19uUTkxYzFkR1RJeXRpXzFTVEw1YnB6ZFJnOA",
       "timestamp": "Dec 22, 2026"
     }
   ],

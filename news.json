@@ -1,6 +1,6 @@
 {
-  "scan_iso": "2026-12-27T16:59:26.548833+00:00",
-  "last_updated": "December 27, 2026 at 04:59 PM UTC",
+  "scan_iso": "2026-12-28T20:51:57.317092+00:00",
+  "last_updated": "December 28, 2026 at 08:51 PM UTC",
   "live_daily_prints": [
     {
       "name": "Note Cat - Desk Organizer & Note Holder",
@@ -8,19 +8,19 @@
       "url": "https://thangs.com/m/1683802"
     },
     {
-      "name": "Keys With a View, self-opening Photo & Key holder.",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/895eab38-d5c2-47ee-a257-6c9b04aec532/Foto%20crop%20text.png",
-      "url": "https://thangs.com/m/1688041"
+      "name": "Diglett Deck Box.3mf",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/91eecd77-cd27-4e58-8cfb-fd715f278fa7/IMG_5359.jpeg",
+      "url": "https://thangs.com/m/1683937"
     },
     {
-      "name": "Poke Friends Backpack Buddies | Fidget Clicker Keychains",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/e3fbef8a-af50-4963-9bc3-75ab35ab78ff/IMG20261221114022%20copy.jpg",
-      "url": "https://thangs.com/m/1685068"
+      "name": "Mini LED lamp",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/558b2cdb-ffd8-48e1-af8c-a7fde7f2319a/model428_05.jpg",
+      "url": "https://thangs.com/m/1685516"
     },
     {
-      "name": "MEMORY BOOK | PHOTO ALBUM",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/7010867c-beeb-4c04-a859-afd52a9261ce/photo_2026-01-08_14-48-03.jpg",
-      "url": "https://thangs.com/m/1495468"
+      "name": "Rose Dragon - Hatchling",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/71920f82-af8d-4c0c-9a4b-e262bf3aa509/rosehatch.png",
+      "url": "https://thangs.com/m/1685185"
     }
   ],
   "youtube_videos": [
@@ -48,7 +48,7 @@
   ],
   "priority_articles": [
     {
-      "id": "web-6691317358653348078",
+      "id": "web-249782898133997214",
       "title": "Bambu P3C/H3C Filament Feed Port Anti-Jam Module #makerworld #bambulab #ams3 #h3c #p3 - NewsBreak: Local News & Alerts",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -58,7 +58,7 @@
       "timestamp": "Dec 25, 2026"
     },
     {
-      "id": "web-6282149773765807753",
+      "id": "web-2429001141589443439",
       "title": "Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000 - Tom's Hardware",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -68,17 +68,17 @@
       "timestamp": "Dec 20, 2026"
     },
     {
-      "id": "web-2570079181210439188",
-      "title": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers - PCMag",
+      "id": "web-7904166684773055004",
+      "title": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers - Yahoo Tech",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
       "target": "H3C",
-      "summary": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers&nbsp;&nbsp;PCMag",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZFFIcW9VcmxFYVpnV3drM3J3Tm5DZHIzQWlLbGZvY1lqZmdQUDBpN19yWVM1azY4SGxZN0JHZ05qRXl3Y2FkaVIxTmpyR3VLU1NJSG1R",
+      "summary": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers&nbsp;&nbsp;Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWHlpWXVfWFJzWmdFNjJ2S2ZKUjdXYXVDaXdTUVIzTU5id01JRVZ4aTFTYkw5bjVfV1BCRXlEb3plT2FaaWpQb3ZXY3BHMHc2cVl2TEZlNnNER281clZZYWRjMEhnNml1bUFoZ3gwZEZFY1FwQmZjTF9vWnA3VUdYdG1OVWpSNndPUzNwS2JB",
       "timestamp": "Dec 19, 2026"
     },
     {
-      "id": "web-2321738749543944298",
+      "id": "web-159439562569860283",
       "title": "Bambu Lab H3C First Look: The Future of 3D Printing? - Yahoo",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -110,17 +110,27 @@
   ],
   "general_articles": [
     {
-      "id": "web-2032303973256320924",
-      "title": "Panda Panda Panda: Open-Source Tool Connects AI Assistants to Bambu Lab 3D Printers - 3Druck.com",
+      "id": "web-8861781563568154425",
+      "title": "Bambu Lab: Building a Connected Future for Desktop 3D Printing - The Hype Magazine",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
       "target": "Bambu Lab",
-      "summary": "Panda Panda Panda: Open-Source Tool Connects AI Assistants to Bambu Lab 3D Printers&nbsp;&nbsp;3Druck.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTEdhOEdZQl96QW5nSlZmbENQQkE3c19QbFZqWTJrZzFUd21WNUZWOUxfZ3ptOUdRUTlpN0xHbU1oWUhtSF9Pc2VVdWFzZHEyWmFEOEtRd0trSTRyMDNwQXlmdlRQaXUzMTJoazI2TkpRUnN2aFg5RGVpX195NGJUeXAycGtMeWN2YkF0TXJqczRCWTNiZ1ZXV3otTmlvVjBIOThmSWh3OW12UUR3ZzlxRVAyMzd0b2hsSVhnMC1WTEg",
+      "summary": "Bambu Lab: Building a Connected Future for Desktop 3D Printing&nbsp;&nbsp;The Hype Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmw2WmJaWVdwUFRuZ0pLcldHMjBfdGg0c3Utd1FjVnA4QlhJNGR3bkh6bVBBT1pOVHBfcV9zWGg4WDZWSmptVG1NSGRxM3VHQUl6SGFHRG9JSU9vSXZ0empSLV9XdHBSNWVJTnBEZnVqQXFNdkdjYUN1NWw2ZnNpVzUtdmU1Z1YyQ3lCU1NLUVFWaTQyMGl2QklCODNvb2gzZjdqMUE4Qmk",
+      "timestamp": "Dec 28, 2026"
+    },
+    {
+      "id": "web-6921983596218833395",
+      "title": "Best 3D Printers 2026: Top Picks for Every Budget - https://3dprinting.com/",
+      "source": "Bambu Hardware Watch",
+      "category": "Hardware Leaks",
+      "target": "Bambu Lab",
+      "summary": "Best 3D Printers 2026: Top Picks for Every Budget&nbsp;&nbsp;https://3dprinting.com/",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzMUMyUlJwODEtVnk1aEJRRGU0WGdiRkhUY21CZkFjNnAyVllkQ1gtendqWnp2aXZuc0tnY2h1SEJCT081dThqdEFDemJQRnk3VmhWV0xmT0hlZ1Q0Rk9Bdw",
       "timestamp": "Dec 26, 2026"
     },
     {
-      "id": "web-6309434356165544254",
+      "id": "web-1037826551478322830",
       "title": "Bambu Lab 3D Printer Authorization Controls and AGPL Dispute Explained - Windows Forum",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -130,7 +140,7 @@
       "timestamp": "Dec 26, 2026"
     },
     {
-      "id": "web-1696815340528577722",
+      "id": "web-8670771734069123437",
       "title": "Bambu Lab might be the best choice for your next 3D printer; but not for me - How-To Geek",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -140,27 +150,37 @@
       "timestamp": "Dec 26, 2026"
     },
     {
-      "id": "web-2728720974480362806",
-      "title": "Bin to Better: California students turn PET bottles into filament and print sensor toys - 3Druck.com",
+      "id": "web-2712533694101041390",
+      "title": "Bambu Lab 3D Printer Comparison 2026: Which Bambu Should You Buy? - https://3dprinting.com/",
+      "source": "FCC & Patent Registry",
+      "category": "Priority Radar",
+      "target": "Bambu Lab",
+      "summary": "Bambu Lab 3D Printer Comparison 2026: Which Bambu Should You Buy?&nbsp;&nbsp;https://3dprinting.com/",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZUE4tNzhwbVFjb3c1SC1sbTN5dlZCbEpBWEVrdi16ZTRYWEVtUXZFZmN3WjdXRkxkOXN5OEtOeEs1eTV2MjJPVU1nUzdCZW9rLUxoMjZDeXdiTDktUUJJNXYyeFZLQzF4c0NFRmw2ZmxlVkdv",
+      "timestamp": "Dec 26, 2026"
+    },
+    {
+      "id": "web-6750016222923428149",
+      "title": "3D Scanner Software 2026: The Complete Guide - https://3dprinting.com/",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
       "target": "Bambu Lab",
-      "summary": "Bin to Better: California students turn PET bottles into filament and print sensor toys&nbsp;&nbsp;3Druck.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUEpHNEtjUVZPajdPQ1ZxNVU4NzRNUTJ0bnhTWFplekc4cS1RMldYcXlZTWx2b19MLUNfNno2WnVVVlExWlY1OThabXRSeWxOOGFFWUVwdW1TR1pSTEl5MFBXdGl5ZzhFd0RXcC1GT1J2Q3lMVVNpZUptclZnMGE2NDhDZ2Q1STBpdGZtczBNbTNPV2JMLUhYZHliU2lkRzl3WGp3amxBSDBGTEdvQU9XX2FnRkZDTXlPZlBFUDFvcDljeFAzMkFr",
-      "timestamp": "Dec 25, 2026"
+      "summary": "3D Scanner Software 2026: The Complete Guide&nbsp;&nbsp;https://3dprinting.com/",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wU0FoYVNodWxUTV9VcGxaOGpLYWlFRnVGejFTdWU3cmtkeU1tYjdXNzlPaEdlZ2k3NDk1NW5HbXkxc2JRbWtvam8wdlFKV1hpVlVIel9ieUQ3WVBBV1lMZFV3",
+      "timestamp": "Dec 26, 2026"
     },
     {
-      "id": "web-7787688090309245001",
-      "title": "2026: A year of VoxelMatters hardware & materials reviews - VoxelMatters",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
+      "id": "web-3468434560081242905",
+      "title": "Best Multicolor 3D Printers 2026: Every System Compared - https://3dprinting.com/",
+      "source": "Bambu Hardware Watch",
+      "category": "Hardware Leaks",
       "target": "Bambu Lab",
-      "summary": "2026: A year of VoxelMatters hardware & materials reviews&nbsp;&nbsp;VoxelMatters",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMUpwRXI4ekhSb1lZRVVGSzZ4c1ZvNWxTcU5FcVVyTFdNTkhQOEZKc1pkbHlyTnRmQnlOZERhcUlGUVJta3hWWG82Z0xJUjFKZU1SNTdhSUFTa1NwYUVmVGVRaUNzSTZjcHh1QnIxX1Q5cGc2T3BfbTAyZzlYaTNSVWZ6dW84RDFqd29Kd9IBkgFBVV95cUxOa3JrVERxa2V5UndLRm9xNENmaTFld2xaU3o5U0x6eXdtLWNyMmRuX040T0VWajZ2UnVvVjJVR2pNZTEzZFhQdzRJTzZNa2lGWWFWN1A0VmZCWDhteGR5eG16UTU1MktFQlNoQjZZcW82TTlsX2VoQ0hmQlppVTlaR2ZpckJpWDB1cUNfOWhNQl82Zw",
-      "timestamp": "Dec 25, 2026"
+      "summary": "Best Multicolor 3D Printers 2026: Every System Compared&nbsp;&nbsp;https://3dprinting.com/",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Oc0NQaHZkbmJsbnBlZlM0b0VrbXQyY0JtQ25qZjZxN29nWm1HV3NxNVBmc2VYTmxWUHEzaVMwdVd1WDl3c2F6ZEhEb0pweUlxQURkNXNyeVJSWnpEMW5KZDk3bWgwTnhjeFdocUs2VQ",
+      "timestamp": "Dec 26, 2026"
     },
     {
-      "id": "web-4732515725824901321",
+      "id": "web-7916993385252516030",
       "title": "Riftbound KDA Couture Collection Deckbox insert - Free 3D Print Model - MakerWorld - Howl.link",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -170,7 +190,7 @@
       "timestamp": "Dec 24, 2026"
     },
     {
-      "id": "web-2754581407390447045",
+      "id": "web-3582671454762246938",
       "title": "Six Rotating Nozzles, No Toolchanger: New Industrial FDM Challenges Stratasys’ Multi-Resolution Printing - All3DP",
       "source": "Bambu Hardware Watch",
       "category": "Hardware Leaks",
@@ -180,17 +200,7 @@
       "timestamp": "Dec 24, 2026"
     },
     {
-      "id": "web-7004572827789797432",
-      "title": "Only Murders in the Building: Bambu Lab A1 mini appears in episode 5 of season six - 3Druck.com",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "Only Murders in the Building: Bambu Lab A1 mini appears in episode 5 of season six&nbsp;&nbsp;3Druck.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWmh2RXk4blpMRklZZXdIN1lTZnlBRktkU0N0elE4N3Q0MnlQdFBTTnZQOE1MeXZuSmtJUEJpSzdkWGNpcW1lTWJjb3ctb3JMVzVXMHRfcjdibnh3UFRad3lCejRtbVNhajlPN3ZSMnRybW8weUJiWUk0b2ZsVEZLZU1hSXNueVhRUzdIWG9HcHFnNTRvZ1lxakZmbV9IRWxlV1QwenZfeGY4MVE3NURxS1prY3U0SzZwVXZWOA",
-      "timestamp": "Dec 23, 2026"
-    },
-    {
-      "id": "web-5284423535938371469",
+      "id": "web-2494358029015781580",
       "title": "Snapmaker U1 Review: Versatile, High-Quality, And Inexpensive - BGR",
       "source": "Bambu Hardware Watch",
       "category": "Hardware Leaks",
@@ -200,7 +210,7 @@
       "timestamp": "Dec 23, 2026"
     },
     {
-      "id": "web-4616938533721020957",
+      "id": "web-954203352844082064",
       "title": "The Bambu Lab P3C made multicolor 3D printing something I don't think twice about - How-To Geek",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -210,23 +220,13 @@
       "timestamp": "Dec 23, 2026"
     },
     {
-      "id": "web-4371085818481057103",
+      "id": "web-7678098949338572686",
       "title": "Aura AQ: 3D-printed air quality monitor raises $94,000 through crowdfunding - 3Druck.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
       "target": "Bambu Lab",
       "summary": "Aura AQ: 3D-printed air quality monitor raises $94,000 through crowdfunding&nbsp;&nbsp;3Druck.com",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUx1RXFYZUxvdVBhbEcxdmozVW9TMWM2blVhYUpheWwzYjZMUmo0QTJmUEptTWxkLVpEV1JySlY0VEdqc1VjYXAyU1lxblJ6Nm0zLVhVV1N1cTV6bko0MElDYXBaSDV0MWZ0RGE3MWw3dnBNYjEtWXRodnJGZzBhSzNHd0FlTnNJS0gycmlwNnA4dnYzbHBHLUFjdktIVHhlT3hJMDkxTmZUTV90b1U4LUZQRC1YM2Fn",
-      "timestamp": "Dec 22, 2026"
-    },
-    {
-      "id": "web-8859805628660975031",
-      "title": "Bambu Lab opens first authorized premium store in PH at SM North EDSA - Speed",
-      "source": "FCC & Patent Registry",
-      "category": "Priority Radar",
-      "target": "Bambu Lab",
-      "summary": "Bambu Lab opens first authorized premium store in PH at SM North EDSA&nbsp;&nbsp;Speed",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBITVkyeXdjaE8tcDNXeWJ2TVlyUUtJWi12QlVCOEZtcklvM2dPQ2VzOThUcGNrcnpXc3hwWmRndXRpbXpoaDc4WEZFQ1ViOS1tNVJLYmYxY3piaU9mUFkwd0dONi0tZ0ZPVXZ1SS1FZkJxQldjQUNBYTJqd0N1alU",
       "timestamp": "Dec 22, 2026"
     }
   ],

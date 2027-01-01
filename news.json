@@ -1,26 +1,26 @@
 {
-  "scan_iso": "2026-12-31T17:56:38.684763+00:00",
-  "last_updated": "December 31, 2026 at 05:56 PM UTC",
+  "scan_iso": "2027-01-01T18:17:49.517301+00:00",
+  "last_updated": "January 01, 2027 at 06:17 PM UTC",
   "live_daily_prints": [
     {
-      "name": "Cute Flexi Hamster",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/d9cbd134-8943-469a-a030-f586d2627cdd/Flex_Hamster5.png",
-      "url": "https://thangs.com/m/1692259"
+      "name": "Ebenezer Scrooge (Pre-Supported)",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/bc89de57-0909-4134-a579-31af3db164d5/resinprint.png",
+      "url": "https://thangs.com/m/1693213"
+    },
+    {
+      "name": "Designers, you can gift memberships!",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/e10735bd-a15a-4204-8bf5-9e19a9943b4c/How%20to%20Gift%20Months%20%26%20Memberships-Cover.jpg",
+      "url": "https://thangs.com/m/1588117"
+    },
+    {
+      "name": "Pen Holder with Inserts (Includes 6 Variants)",
+      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/cc4650c5-7687-41b9-b5f3-875a0593aad0/Pen%20Holder%20with%20Inserts.png",
+      "url": "https://thangs.com/m/1685895"
     },
     {
       "name": "ENIQUE3D Authorised Seller Badge, includes US spelling of Au",
       "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/f85fbc55-d3a9-4eb8-8807-1198be12cb01/Screenshot%202026-12-30%20at%2019.11.37.png",
       "url": "https://thangs.com/m/1693286"
-    },
-    {
-      "name": "Lovebug - Hatchling",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/f419d881-d06a-46db-a59d-5b71daa08f4c/lovebug.png",
-      "url": "https://thangs.com/m/1685184"
-    },
-    {
-      "name": "Cute Flexi Starfish (Toy, Keychain, Magnet) + Pirate version",
-      "img": "https://storage.googleapis.com/production-thangs-public/uploads/attachments/1198a5e9-0663-4be5-bd59-2a2bfdab7721/Starfish_thangs.png",
-      "url": "https://thangs.com/m/1553837"
     }
   ],
   "youtube_videos": [
@@ -48,7 +48,7 @@
   ],
   "priority_articles": [
     {
-      "id": "web-5631995361504588260",
+      "id": "web-6535466677503792421",
       "title": "Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000 - Tom's Hardware",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
@@ -58,13 +58,13 @@
       "timestamp": "Dec 20, 2026"
     },
     {
-      "id": "web-1460913693781494210",
-      "title": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers - PCMag",
+      "id": "web-4086933415907591781",
+      "title": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers - Yahoo Tech",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
       "target": "H3C",
-      "summary": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers&nbsp;&nbsp;PCMag",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZFFIcW9VcmxFYVpnV3drM3J3Tm5DZHIzQWlLbGZvY1lqZmdQUDBpN19yWVM1azY4SGxZN0JHZ05qRXl3Y2FkaVIxTmpyR3VLU1NJSG1R",
+      "summary": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers&nbsp;&nbsp;Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWHlpWXVfWFJzWmdFNjJ2S2ZKUjdXYXVDaXdTUVIzTU5id01JRVZ4aTFTYkw5bjVfV1BCRXlEb3plT2FaaWpQb3ZXY3BHMHc2cVl2TEZlNnNER281clZZYWRjMEhnNml1bUFoZ3gwZEZFY1FwQmZjTF9vWnA3VUdYdG1OVWpSNndPUzNwS2JB",
       "timestamp": "Dec 19, 2026"
     },
     {
@@ -90,7 +90,37 @@
   ],
   "general_articles": [
     {
-      "id": "web-5119340366136025183",
+      "id": "web-5285868691073620125",
+      "title": "WIIBOOX Launches WAI OS, an AI Agent Operating System for 3D Printing - Palm Beach Daily News",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "WIIBOOX Launches WAI OS, an AI Agent Operating System for 3D Printing&nbsp;&nbsp;Palm Beach Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMXc5Q09ONG9sVEJSUGNhN2tDU2VVUGc2Q2JOTUoyQTBhWnpQMF9ncF8xb3JtakRxdkNQMkNHbVdvLWYzM3AwSmpOakhYRjhVNnQtSmZ3bC0yOXpNX21vM0JxWjhsam4tUU1hQVJuSFl1T295OEJsU2o0T2s1SWo0bjJNQzZPN3diNUhaV1ExRWN6ODJ4bi1JUEZUVWdpYnpDZG1oekdjYVAyTmotRW5IRjZweWM3Wks4S01iWnloaXBSM1g3Y1NwQXBKaw",
+      "timestamp": "Jan 01, 2027"
+    },
+    {
+      "id": "web-8379414319442808772",
+      "title": "HVT Lab’s Tiny Clamshell E-Ink Typer Brings Focused Writing to an ESP32 - TechEBlog -",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "HVT Lab’s Tiny Clamshell E-Ink Typer Brings Focused Writing to an ESP32&nbsp;&nbsp;TechEBlog -",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tdVlTb2pOd05xX1pvaGxpaTFXNnVlWV9NUFpTN0hfYzlkZW9keVA0RzMzc2pCSFVrSXVtQi1rTW94ZUhRSG9xOW5fZEJUdWNZZEFSMFQ3dzkyX2Q3MF83NDZpVFJBc1RPcGFWbGx2R1h4WDIxTV9jaWFZeEY",
+      "timestamp": "Jan 01, 2027"
+    },
+    {
+      "id": "web-2191929968464367412",
+      "title": "Bambu Lab: Three former DJI employees reportedly have to pay damages to DJI after switching jobs - 3Druck.com",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Bambu Lab: Three former DJI employees reportedly have to pay damages to DJI after switching jobs&nbsp;&nbsp;3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYVVramt0ZlVxWHBiZnBDNXFwekZ2azB3bjhaeWZoY05YRUJVYlhmbk5UQ3NpcTJ0dmFodzhKY3dnaW94ZWtqb0N6SUNmeXdvMS1zOHA0eFJzaFVhVUhRaktobHFLUmt6WU5TdVJXOVhWcEZXWlpIMVp4dEcyaFJ5TnM2ZjR4eUMzZHFyTThFWl84bjMzbVhVXy1GU2RaUFRtU3VUVEQ4OWhBS0tiLW5uamVfNjJSd2l5czdXdUd3MF9PdUVqTFBDeENMeEphX3hBeUVVVGp0NU5ER1ZhS294ZFFrNnRxUQ",
+      "timestamp": "Dec 31, 2026"
+    },
+    {
+      "id": "web-7814753872910453774",
       "title": "How disruptive is Claude’s 3D designer, really? A hands-on review and a free alternative - Notebookcheck",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -100,7 +130,7 @@
       "timestamp": "Dec 31, 2026"
     },
     {
-      "id": "web-1037907097052178758",
+      "id": "web-941411012161028457",
       "title": "A Firmware Typo May Be Silently Eating Your iPhone Storage - Gadget Review",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -110,7 +140,7 @@
       "timestamp": "Dec 30, 2026"
     },
     {
-      "id": "web-1161377311732240503",
+      "id": "web-2934702739345165148",
       "title": "Bambu Lab: Connecting Education, Product Design, and Real-World Innovation - Big News Network.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -120,7 +150,7 @@
       "timestamp": "Dec 30, 2026"
     },
     {
-      "id": "web-4301152417434603700",
+      "id": "web-2769432774129225481",
       "title": "pi-3d-printing: Plugin Brings AI Agents, OpenSCAD, and Bambu Studio Into a Shared Session - 3Druck.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -130,7 +160,7 @@
       "timestamp": "Dec 30, 2026"
     },
     {
-      "id": "web-2393578417234124187",
+      "id": "web-502569180965929505",
       "title": "World's Fastest 3D-Printed Drone Hits 461 Mph, Resets Record for Desktop-Printed Quadcopters - autoevolution",
       "source": "Bambu Hardware Watch",
       "category": "Hardware Leaks",
@@ -140,7 +170,17 @@
       "timestamp": "Dec 30, 2026"
     },
     {
-      "id": "web-5157547451841891199",
+      "id": "web-7479725418490419886",
+      "title": "Bambu Lab: Building a Connected Future for Desktop 3D Printing - The Hype Magazine",
+      "source": "Bambu Ecosystem",
+      "category": "Bambu News",
+      "target": "Bambu Lab",
+      "summary": "Bambu Lab: Building a Connected Future for Desktop 3D Printing&nbsp;&nbsp;The Hype Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmw2WmJaWVdwUFRuZ0pLcldHMjBfdGg0c3Utd1FjVnA4QlhJNGR3bkh6bVBBT1pOVHBfcV9zWGg4WDZWSmptVG1NSGRxM3VHQUl6SGFHRG9JSU9vSXZ0empSLV9XdHBSNWVJTnBEZnVqQXFNdkdjYUN1NWw2ZnNpVzUtdmU1Z1YyQ3lCU1NLUVFWaTQyMGl2QklCODNvb2gzZjdqMUE4Qmk",
+      "timestamp": "Dec 30, 2026"
+    },
+    {
+      "id": "web-7501885019932522350",
       "title": "Tailored Fits 3D Prints Custom Insoles for Ski Boots - 3dprinting.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -150,7 +190,7 @@
       "timestamp": "Dec 30, 2026"
     },
     {
-      "id": "web-6265962281044466659",
+      "id": "web-81255310288624727",
       "title": "How to print your own wind turbine - 3dprinting.com",
       "source": "Bambu Ecosystem",
       "category": "Bambu News",
@@ -160,53 +200,13 @@
       "timestamp": "Dec 30, 2026"
     },
     {
-      "id": "web-330344274403478668",
+      "id": "web-8619671445323333282",
       "title": "Bambu Lab P3C Review: With This 3D Printer, Tool-Swap Until You Drop - PCMag",
       "source": "FCC & Patent Registry",
       "category": "Priority Radar",
       "target": "Bambu Lab",
       "summary": "Bambu Lab P3C Review: With This 3D Printer, Tool-Swap Until You Drop&nbsp;&nbsp;PCMag",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sTWNZMHpkNmdFNXBjekducGdNbl90NjhJRUdzY0ozaERNRUJNVWhCaVR2TFNFYy13VzY3YVM3LW1FOWh0TWUzd1RYeWJTeXczdWVTRmFR",
-      "timestamp": "Dec 29, 2026"
-    },
-    {
-      "id": "web-149171958089012766",
-      "title": "Bambuddy 1.4: Open-Source Alternative to Bambu Cloud Gets AI Interface and New Print Farm Features - 3Druck.com",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "Bambuddy 1.4: Open-Source Alternative to Bambu Cloud Gets AI Interface and New Print Farm Features&nbsp;&nbsp;3Druck.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWDQ0bzVwZGk1cUVQUEtfV0hVMHg5MTF5UUliNVhmQjZ1dzRsbWU4LVZUOHM3c2ltSmVvZEtQemtxckF2aUVaSXhHSlFEZXlHcWJDd3VtTC1zSmhPUEtCdlRtVWRmTVJNbnN5OFNFalAtSTlrSzZ6OE9DcDRPbjREbm5CM1U4UmV3blZIVUw4Ti1LVVE",
-      "timestamp": "Dec 29, 2026"
-    },
-    {
-      "id": "web-3138711250187246305",
-      "title": "New: A 3D Printed Guitar - 3dprinting.com",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "New: A 3D Printed Guitar&nbsp;&nbsp;3dprinting.com",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IT3JoNkg4N29BaS15ay1KbFRpQXh5RmlzdkpFUzdzamc5aEhWS0pXcGRsRVFVRTZ4bk94amxjMTVnWkFYbWpBZWRMQmVvdFlSZkZ1RUhaYmpQa2FDUGxCYmY2VQ",
-      "timestamp": "Dec 29, 2026"
-    },
-    {
-      "id": "web-455243291686211060",
-      "title": "3D Printing Safety Guide 2026: Fumes, Fire, Resin & PPE - 3dprinting.com",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "3D Printing Safety Guide 2026: Fumes, Fire, Resin & PPE&nbsp;&nbsp;3dprinting.com",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JWDZGU2ZkZ1JCd1NPcUl2UjZlWEk0UXZsS05rSVRIdjZVMVJQZ2s0LW1ZRzdKWlRpRTNpemNSeVZRaktZT3dsVzhna1JnSEZxOUFLMGlxYWxabFRZQjdvVF92Si0ydw",
-      "timestamp": "Dec 29, 2026"
-    },
-    {
-      "id": "web-6423875196154154197",
-      "title": "3D Printed Lid Sealer for Restaurants Tested at Chipotle - 3dprinting.com",
-      "source": "Bambu Ecosystem",
-      "category": "Bambu News",
-      "target": "Bambu Lab",
-      "summary": "3D Printed Lid Sealer for Restaurants Tested at Chipotle&nbsp;&nbsp;3dprinting.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeDgtQzNyaldjSHpaNUp4MkVIZXZWUjVxYUdIZTJVbGw5d1BZSFhjMlQ3SE8zUllrUGZydzZYbnZ3UHlsVG84M0Vma1RkT0pJSHc1Y1BNb0Rjb0VGWXB3UUNlandXRnFmdUxBM1RTRVF3WlBPcEt5UmFUNjdRZk5iZVI2ZUw4X3VtTnFvbkIwUQ",
       "timestamp": "Dec 29, 2026"
     }
   ],
